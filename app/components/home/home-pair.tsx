@@ -18,7 +18,7 @@ export function HomePair({
   return (
     <div
       data-home-pair={name}
-      className="home-pair grid min-w-0 grid-cols-1 items-start gap-2 lg:grid-cols-2 lg:gap-6"
+      className="home-pair grid min-w-0 grid-cols-1 items-start gap-home-modules-mobile lg:grid-cols-2 lg:gap-home-modules-desktop"
     >
       {first}
       {second}

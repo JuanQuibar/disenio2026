@@ -1,3 +1,4 @@
+import { opinionSamples } from "@/app/content/home-section-samples";
 import { OpinionListado } from "./opinion-listado";
 
 export function OpinionWrapper() {
@@ -24,8 +25,8 @@ export function OpinionWrapper() {
           Las miradas más leídas de la región
         </span>
       </div>
-      <div className="opinion-panel p-2 pb-4 bg-white rounded-lg shadow-md">
-        <OpinionListado />
+      <div className="opinion-panel p-2 pb-4 bg-white rounded-panel shadow-editorial-panel">
+        <OpinionListado opinions={opinionSamples} />
       </div>
     </div>
   );

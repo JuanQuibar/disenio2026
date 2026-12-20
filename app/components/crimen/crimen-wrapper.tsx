@@ -1,18 +1,9 @@
 import { CrimenPrincipal } from "./crimen-principal";
 import { CrimenListado } from "./crimen-listado";
-import { fetchFotos } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
+import { crimenSample } from "@/app/content/home-lead-list-samples";
 import { EditorialLeadListLayout } from "@/app/components/news-shared/editorial-lead-list-layout";
 
-export async function CrimenWrapper() {
-  const fotos = await fetchFotos();
-  const fotosCrimen = fotos.slice(22, 27);
-
-  const principalFoto = fotosCrimen[0];
-  const listaFotos = fotosCrimen.slice(1, 5);
-
-  if (!principalFoto) return null;
-
+export function CrimenWrapper() {
   return (
     <EditorialLeadListLayout
       id="crimen"
@@ -21,8 +12,8 @@ export async function CrimenWrapper() {
       desktopTitle="Crimen & Policiales"
       desktopMeta="Investigación y Justicia"
       tone="crime"
-      lead={<CrimenPrincipal foto={editorialPhotos.crimen} />}
-      list={<CrimenListado fotos={listaFotos} />}
+      lead={<CrimenPrincipal story={crimenSample.lead} />}
+      list={<CrimenListado stories={crimenSample.list} />}
     />
   );
 }

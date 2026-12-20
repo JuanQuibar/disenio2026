@@ -1,21 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{ source: "/opcion", destination: "/", permanent: true }];
+  },
   images: {
     remotePatterns: [
       {
         protocol: "https",
         hostname: "images.pexels.com",
       },
-      {
-        protocol: "https",
-        hostname: "cdn.jwplayer.com",
-        port: "",
-        pathname: "/**", // Permite cualquier ruta dentro de este dominio
-      },
     ],
   },
-  /* config options here */
 };
 
 export default nextConfig;

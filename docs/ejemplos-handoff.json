@@ -1,0 +1,1268 @@
+{
+  "descripcion": "Datos de presentación de muestra. Las direcciones example.invalid ilustran la forma de un medio externo.",
+  "formatos": {
+    "cobertura-video": {
+      "story": {
+        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+        "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud",
+        "author": "Natalia Sosa Abagianos",
+        "live": {
+          "mobileLabel": "LIVE",
+          "desktopLabel": "EN VIVO"
+        },
+        "coverageLabel": "COBERTURA EXTRAORDINARIA • URGENCIA REGIONAL",
+        "transmissionLabel": "Mendoza • Transmisión Simultánea HD",
+        "editionLabel": "EDICIÓN ESPECIAL",
+        "videoDescription": "Ejercicio de entrenamiento militar en un bosque denso",
+        "related": [
+          {
+            "mobileCategory": "Oqua pronobis",
+            "desktopCategory": "Vialidad Provincial",
+            "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+            "summary": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis"
+          },
+          {
+            "mobileCategory": "Pectrom dicta",
+            "desktopCategory": "Mendoza & Región",
+            "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+            "summary": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt iam",
+            "author": "Facundo García"
+          }
+        ]
+      },
+      "videoUrl": "https://example.invalid/cobertura/ejemplo.mp4"
+    },
+    "cabecera-editorial": {
+      "apertura": {
+        "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+        "summary": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure",
+        "author": "Gustavo de Marinis",
+        "desktopCategory": "DECISIÓN ESTRATÉGICA REGIONAL",
+        "desktopTag": "INFORME ESPECIAL",
+        "keyPoints": {
+          "title": "Claves de la resolución ministerial:",
+          "items": [
+            "Licitación pública de 14 compuertas automatizadas telemétricas en mayo",
+            "Incentivos fiscales a fincas con tecnificación de riego por goteo certificado",
+            "Monitoreo de glaciares satelital conjunto con IANIGLA-CONICET"
+          ]
+        },
+        "foto": {
+          "src": "/fotos-muestra/home/apertura-cosecha-vinedo.webp",
+          "alt": "Trabajador cosechando uvas en un viñedo de Mendoza, con la cordillera de fondo"
+        }
+      },
+      "principales": [
+        {
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "summary": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-mercado.webp",
+            "alt": "Feriante en un mercado de Mendoza"
+          }
+        },
+        {
+          "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "summary": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-recoleta.webp",
+            "alt": "Personas en la feria de Recoleta, Buenos Aires"
+          }
+        },
+        {
+          "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "summary": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-encuentro-parque.webp",
+            "alt": "Un grupo participa de una actividad al aire libre en un parque"
+          }
+        },
+        {
+          "title": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "summary": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-ciudad-mendoza.webp",
+            "alt": "Vista de Mendoza con la cordillera al fondo"
+          }
+        },
+        {
+          "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+          "summary": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-vinedos-tunuyan.webp",
+            "alt": "Filas de viñedos en Tunuyán, Mendoza"
+          }
+        },
+        {
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "summary": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat",
+          "author": "Sara González",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-camino-andino.webp",
+            "alt": "Camino que atraviesa un paisaje montañoso en Mendoza"
+          }
+        }
+      ],
+      "agenciaMobile": [
+        {
+          "id": "ultima-hora-0",
+          "titulo": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+          "volanta": "Economía",
+          "hora": "14:48",
+          "contribuciones": [
+            {
+              "fuente": "Cronista",
+              "parrafo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure"
+            },
+            {
+              "fuente": "iProfesional",
+              "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+            },
+            {
+              "fuente": "Infobae",
+              "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+            }
+          ]
+        },
+        {
+          "id": "ultima-hora-1",
+          "titulo": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "volanta": "Internacionales",
+          "hora": "14:41",
+          "contribuciones": [
+            {
+              "fuente": "Página 12",
+              "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+            },
+            {
+              "fuente": "iProfesional",
+              "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+            }
+          ]
+        },
+        {
+          "id": "ultima-hora-2",
+          "titulo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "volanta": "Crisis del petróleo",
+          "hora": "14:34",
+          "contribuciones": [
+            {
+              "fuente": "Clarín",
+              "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+            },
+            {
+              "fuente": "La Nación",
+              "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+            },
+            {
+              "fuente": "Página 12",
+              "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+            }
+          ]
+        },
+        {
+          "id": "ultima-hora-3",
+          "titulo": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "volanta": "Finanzas",
+          "hora": "14:27",
+          "contribuciones": [
+            {
+              "fuente": "Infobae",
+              "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+            },
+            {
+              "fuente": "Página 12",
+              "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+            }
+          ]
+        },
+        {
+          "id": "ultima-hora-4",
+          "titulo": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "volanta": "Inseguridad",
+          "hora": "14:20",
+          "contribuciones": [
+            {
+              "fuente": "Clarín",
+              "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+            },
+            {
+              "fuente": "Página 12",
+              "parrafo": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur"
+            },
+            {
+              "fuente": "a24",
+              "parrafo": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat"
+            },
+            {
+              "fuente": "La Nación",
+              "parrafo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud"
+            }
+          ]
+        }
+      ],
+      "lateralDesktop": {
+        "ahora": [
+          {
+            "id": "ultima-hora-0",
+            "titulo": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+            "volanta": "Economía",
+            "hora": "14:48",
+            "contribuciones": [
+              {
+                "fuente": "Cronista",
+                "parrafo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure"
+              },
+              {
+                "fuente": "iProfesional",
+                "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+              },
+              {
+                "fuente": "Infobae",
+                "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+              }
+            ]
+          },
+          {
+            "id": "ultima-hora-1",
+            "titulo": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+            "volanta": "Internacionales",
+            "hora": "14:41",
+            "contribuciones": [
+              {
+                "fuente": "Página 12",
+                "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+              },
+              {
+                "fuente": "iProfesional",
+                "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+              }
+            ]
+          },
+          {
+            "id": "ultima-hora-2",
+            "titulo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+            "volanta": "Crisis del petróleo",
+            "hora": "14:34",
+            "contribuciones": [
+              {
+                "fuente": "Clarín",
+                "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+              },
+              {
+                "fuente": "La Nación",
+                "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+              },
+              {
+                "fuente": "Página 12",
+                "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+              }
+            ]
+          },
+          {
+            "id": "ultima-hora-3",
+            "titulo": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+            "volanta": "Finanzas",
+            "hora": "14:27",
+            "contribuciones": [
+              {
+                "fuente": "Infobae",
+                "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+              },
+              {
+                "fuente": "Página 12",
+                "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+              }
+            ]
+          },
+          {
+            "id": "ultima-hora-4",
+            "titulo": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+            "volanta": "Inseguridad",
+            "hora": "14:20",
+            "contribuciones": [
+              {
+                "fuente": "Clarín",
+                "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+              },
+              {
+                "fuente": "Página 12",
+                "parrafo": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur"
+              },
+              {
+                "fuente": "a24",
+                "parrafo": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat"
+              },
+              {
+                "fuente": "La Nación",
+                "parrafo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud"
+              }
+            ]
+          },
+          {
+            "id": "ultima-hora-5",
+            "titulo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+            "volanta": "Política",
+            "hora": "14:13",
+            "contribuciones": [
+              {
+                "fuente": "Página 12",
+                "parrafo": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur"
+              },
+              {
+                "fuente": "La Nación",
+                "parrafo": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat"
+              }
+            ]
+          }
+        ],
+        "anuncio": {
+          "foto": {
+            "src": "/aviso_pepsi.jpeg",
+            "alt": "Publicidad de muestra Pepsi"
+          },
+          "width": 300,
+          "height": 600
+        },
+        "encuesta": {
+          "question": "Quaestio de opinione publica: Lorem ipsum dolor sit amet?",
+          "totalVotes": 1245,
+          "options": [
+            {
+              "text": "Optio Prima: Consectetur adipiscing elit",
+              "percentage": 45
+            },
+            {
+              "text": "Optio Secunda: Sed do eiusmod tempor",
+              "percentage": 25
+            },
+            {
+              "text": "Optio Tertia: Ut labore et dolore magna",
+              "percentage": 20
+            },
+            {
+              "text": "Optio Quarta: Ut enim ad minim veniam",
+              "percentage": 10
+            }
+          ]
+        },
+        "avancesIa": [
+          {
+            "id": "avances-ia-1",
+            "titulo": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+            "volanta": "GEOPOLÍTICA",
+            "hora": "",
+            "contribuciones": [
+              {
+                "fuente": "La Nación",
+                "parrafo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure"
+              },
+              {
+                "fuente": "Infobae",
+                "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+              }
+            ]
+          },
+          {
+            "id": "avances-ia-2",
+            "titulo": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+            "volanta": "ESTADOS UNIDOS",
+            "hora": "",
+            "contribuciones": [
+              {
+                "fuente": "Clarín",
+                "parrafo": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa"
+              },
+              {
+                "fuente": "Página 12",
+                "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+              }
+            ]
+          },
+          {
+            "id": "avances-ia-3",
+            "titulo": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+            "volanta": "EUROPA",
+            "hora": "",
+            "contribuciones": [
+              {
+                "fuente": "Infobae",
+                "parrafo": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi"
+              },
+              {
+                "fuente": "Cronista",
+                "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+              }
+            ]
+          },
+          {
+            "id": "avances-ia-4",
+            "titulo": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+            "volanta": "MEDIO ORIENTE",
+            "hora": "",
+            "contribuciones": [
+              {
+                "fuente": "La Nación",
+                "parrafo": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque"
+              },
+              {
+                "fuente": "a24",
+                "parrafo": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "principal-cuatro": {
+      "title": "Política & Gobierno",
+      "subtitle": "Legislatura y Poder Ejecutivo",
+      "tone": "default",
+      "lead": {
+        "author": "Analía Doña",
+        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+        "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud",
+        "foto": {
+          "src": "/fotos-muestra/home/politica-manifestacion-congreso.webp",
+          "alt": "Mujer en una manifestación frente al Congreso argentino"
+        }
+      },
+      "list": [
+        {
+          "category": "Coparticipación",
+          "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-edificio-mendoza.webp",
+            "alt": "Edificio Gómez en la ciudad de Mendoza"
+          }
+        },
+        {
+          "category": "Congreso Nacional",
+          "author": "Julián Imazio",
+          "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-congreso-nacional.webp",
+            "alt": "Fachada del Congreso de la Nación en Buenos Aires"
+          }
+        },
+        {
+          "category": "Poder Judicial",
+          "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-corte-suprema.webp",
+            "alt": "Fachada del Palacio de Justicia en Buenos Aires"
+          }
+        },
+        {
+          "category": "Municipios",
+          "author": "Rosana Villegas",
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-cabildo.webp",
+            "alt": "Fachada del Cabildo de Buenos Aires"
+          }
+        }
+      ]
+    },
+    "retratos": {
+      "title": "Gente & Cultura Cuyana",
+      "profiles": [
+        {
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-calle.webp",
+            "alt": "Mujer caminando por una calle de Buenos Aires"
+          }
+        },
+        {
+          "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-mujer.webp",
+            "alt": "Retrato de una mujer en Buenos Aires"
+          }
+        },
+        {
+          "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-hombre.webp",
+            "alt": "Retrato de un hombre en Buenos Aires"
+          }
+        },
+        {
+          "title": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-parque.webp",
+            "alt": "Retrato de un hombre en un parque de Buenos Aires"
+          }
+        },
+        {
+          "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-fondo-colorido.webp",
+            "alt": "Retrato de una mujer frente a una pared colorida en Buenos Aires"
+          }
+        },
+        {
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "foto": {
+            "src": "/fotos-muestra/home/gente-retrato-escalinata.webp",
+            "alt": "Retrato de un hombre que baja una escalinata en Buenos Aires"
+          }
+        }
+      ]
+    },
+    "firmas": {
+      "title": "Firmas & Opinión Editorial",
+      "opinions": [
+        {
+          "author": "Juan Quibar",
+          "imageSrc": "/cara1.png",
+          "desktopKicker": "Panorama Político",
+          "title": "Lorem ipsum dolor sit amet consectetur adipiscing elit",
+          "desktopTitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt"
+        },
+        {
+          "author": "Paola Alé",
+          "imageSrc": "/cara3.png",
+          "desktopKicker": "Sociedad & Derechos",
+          "title": "Ut enim ad minim veniam quis nostrud exercitation ullamco",
+          "desktopTitle": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea"
+        },
+        {
+          "author": "Pablo Philippens",
+          "imageSrc": "/cara2.png",
+          "desktopKicker": "Economía & Negocios",
+          "title": "Sed do eiusmod tempor incididunt ut labore et dolore magna",
+          "desktopTitle": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat"
+        },
+        {
+          "author": "Paola Piquer",
+          "imageSrc": "/cara4.png",
+          "desktopKicker": "Cultura Cuyo",
+          "title": "Duis aute irure dolor in reprehenderit in voluptate velit",
+          "desktopTitle": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit"
+        }
+      ]
+    },
+    "panel-deportivo": {
+      "title": "Ovación",
+      "logo": {
+        "src": "/LOGO-OVACION.svg",
+        "alt": "Ovación"
+      },
+      "agenda": {
+        "source": "datafactory",
+        "widget": "agenda-general"
+      },
+      "lead": {
+        "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+        "summary": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur",
+        "author": "Analía Doña",
+        "kicker": "INDEPENDIENTE RIVADAVIA",
+        "foto": {
+          "src": "/fotos-muestra/home/ovacion-futbolista.webp",
+          "alt": "Futbolista en un partido local argentino"
+        }
+      },
+      "list": [
+        {
+          "category": "COPA ARGENTINA",
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-rugby.webp",
+            "alt": "Jugadores de rugby saltan para disputar la pelota"
+          }
+        },
+        {
+          "category": "MERCADO DE PASES",
+          "author": "Julián Imazio",
+          "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-atletismo.webp",
+            "alt": "Atletas corren por la curva de una pista"
+          }
+        },
+        {
+          "category": "LIGA PROFESIONAL",
+          "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-deporte-en-cancha.webp",
+            "alt": "Jugadores disputan un partido de sepak takraw"
+          }
+        },
+        {
+          "category": "FÚTBOL INTERNACIONAL",
+          "author": "Rosana Villegas",
+          "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-partido-futbol.webp",
+            "alt": "Jugadores disputan la pelota en un partido de fútbol"
+          }
+        }
+      ],
+      "ticker": [
+        {
+          "kicker": "INDEPENDIENTE RIVADAVIA",
+          "text": "prepara su próximo desafío"
+        },
+        {
+          "kicker": "COPA ARGENTINA",
+          "text": "se define el cuadro de la nueva ronda"
+        },
+        {
+          "kicker": "MERCADO DE PASES",
+          "text": "últimas novedades de los equipos mendocinos"
+        },
+        {
+          "kicker": "LIGA PROFESIONAL",
+          "text": "resultados y posiciones actualizadas"
+        }
+      ]
+    },
+    "ultimas-noticias": {
+      "title": "ULTIMATEM",
+      "stories": [
+        {
+          "category": "LOREM IPSUM",
+          "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-encuentro-aire-libre.webp",
+            "alt": "Grupo de amigos sentados al aire libre"
+          }
+        },
+        {
+          "category": "DOLOR SIT",
+          "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-actividad-grupal.webp",
+            "alt": "Personas participan de una actividad grupal al aire libre"
+          }
+        },
+        {
+          "category": "AMET CONSECTETUR",
+          "author": "María González",
+          "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-amigos-playa.webp",
+            "alt": "Cuatro amigos conversan en la playa"
+          }
+        },
+        {
+          "category": "ADIPISCING ELIT",
+          "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-fotografos-en-calle.webp",
+            "alt": "Fotógrafos posan juntos en una calle"
+          }
+        },
+        {
+          "category": "SED EIUSMOD",
+          "author": "Carlos Pérez",
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-grupo-en-playa.webp",
+            "alt": "Un grupo de amigos se reúne en una playa"
+          }
+        },
+        {
+          "category": "TEMPOR INCIDIDUNT",
+          "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-grupo-jardin.webp",
+            "alt": "Grupo de personas reunidas entre plantas y árboles"
+          }
+        },
+        {
+          "category": "UT LABORE",
+          "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-jornada-campo.webp",
+            "alt": "Amigos compartiendo un encuentro en el campo"
+          }
+        },
+        {
+          "category": "DOLORE MAGNA",
+          "author": "Laura Martínez",
+          "title": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-grupo-parque.webp",
+            "alt": "Un grupo conversa en un parque soleado"
+          }
+        },
+        {
+          "category": "ALIQUA ENIM",
+          "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-paseo-invernal.webp",
+            "alt": "Cuatro amigos con ropa de abrigo pasean al aire libre"
+          }
+        },
+        {
+          "category": "MINIM VENIAM",
+          "author": "Diego Sánchez",
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "foto": {
+            "src": "/fotos-muestra/home/ultimas-baile-aire-libre.webp",
+            "alt": "Personas bailan juntas al aire libre"
+          }
+        }
+      ]
+    },
+    "videos-mam": {
+      "playlistId": "playlist-muestra",
+      "videos": [
+        {
+          "id": "mam-muestra-01",
+          "source": "mam",
+          "title": "Resumen de muestra en video",
+          "description": "Descripción de un video de muestra",
+          "durationSeconds": 42,
+          "videoUrl": "https://example.invalid/mam/reel-01.mp4",
+          "thumbnailUrl": "https://example.invalid/mam/reel-01.webp"
+        }
+      ]
+    },
+    "videos-shorts": {
+      "playlistId": "playlist-muestra",
+      "shorts": [
+        {
+          "id": "DEMO_SHORT1",
+          "source": "youtube",
+          "title": "Short de muestra",
+          "thumbnailUrl": "https://example.invalid/shorts/short-01.webp"
+        }
+      ]
+    },
+    "videos-branded": {
+      "brandName": "Qué comer",
+      "category": "Comidas",
+      "logo": {
+        "src": "/a-comer.png",
+        "alt": "Qué comer"
+      },
+      "sponsorLabel": "Sponsor",
+      "videos": [
+        {
+          "id": "branded-muestra-01",
+          "source": "pexels",
+          "title": "Tres recetas rápidas para resolver la cena de esta semana",
+          "videoUrl": "https://example.invalid/branded/receta-01.mp4",
+          "thumbnailUrl": "https://example.invalid/branded/receta-01.webp",
+          "category": "Comidas",
+          "brandName": "Qué comer"
+        }
+      ]
+    },
+    "participacion-analisis": {
+      "encuesta": {
+        "question": "Quaestio de opinione publica: Lorem ipsum dolor sit amet?",
+        "totalVotes": 1245,
+        "options": [
+          {
+            "text": "Optio Prima: Consectetur adipiscing elit",
+            "percentage": 45
+          },
+          {
+            "text": "Optio Secunda: Sed do eiusmod tempor",
+            "percentage": 25
+          },
+          {
+            "text": "Optio Tertia: Ut labore et dolore magna",
+            "percentage": 20
+          },
+          {
+            "text": "Optio Quarta: Ut enim ad minim veniam",
+            "percentage": 10
+          }
+        ]
+      },
+      "senatus": {
+        "primera": {
+          "story": {
+            "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+            "summary": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi",
+            "author": "Marcus Aurelius"
+          },
+          "media": {
+            "kind": "video",
+            "src": "https://example.invalid/senatus/analisis.mp4"
+          },
+          "respaldo": {
+            "src": "/fotos-muestra/home/senatus-recinto-legislativo.webp",
+            "alt": "Bancas y escritorios en un recinto legislativo"
+          }
+        },
+        "segunda": {
+          "story": {
+            "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+            "summary": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque",
+            "author": "Marcus Aurelius"
+          },
+          "media": {
+            "kind": "image",
+            "src": "/fotos-muestra/home/senatus-congreso-fachada.webp",
+            "alt": "Vista del Congreso Nacional de la Argentina"
+          }
+        }
+      }
+    },
+    "transmisiones-anuncio": {
+      "senales": [
+        {
+          "id": "canal-7",
+          "title": "Canal 7 en vivo",
+          "source": "youtube",
+          "mode": "reproductor-en-bloque"
+        },
+        {
+          "id": "radio-nihuil",
+          "title": "Radio Nihuil en vivo",
+          "source": "youtube",
+          "mode": "reproductor-al-tocar"
+        }
+      ],
+      "anuncio": {
+        "width": 300,
+        "height": 250,
+        "etiqueta": "Publicidad",
+        "modo": "reserva"
+      }
+    },
+    "grafico-chat": {
+      "grafico": {
+        "title": "Gráfico interactivo",
+        "mobile": {
+          "modo": "reserva",
+          "texto": "Espacio reservado para el gráfico interactivo responsive"
+        },
+        "desktop": {
+          "modo": "video-de-muestra",
+          "src": "/video_nepal.mp4"
+        }
+      },
+      "chat": {
+        "title": "Chat Vox Dei",
+        "modo": "respuesta-de-muestra"
+      }
+    },
+    "publicidad-adaptable": {
+      "mobile": {
+        "width": 300,
+        "height": 250,
+        "etiqueta": "Publicidad",
+        "modo": "reserva"
+      },
+      "desktop": {
+        "etiqueta": "Espacio publicitario",
+        "formato": "leaderboard",
+        "title": "VENDIMIA CONNECT 2026",
+        "llamada": "Reservar Experiencia"
+      }
+    },
+    "espacio-juegos": {
+      "mobile": {
+        "title": "Sudoku del Día",
+        "tablero": [
+          [
+            5,
+            3,
+            "",
+            "",
+            7,
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            6,
+            "",
+            "",
+            1,
+            9,
+            5,
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            9,
+            8,
+            "",
+            "",
+            "",
+            "",
+            6,
+            ""
+          ],
+          [
+            8,
+            "",
+            "",
+            "",
+            6,
+            "",
+            "",
+            "",
+            3
+          ],
+          [
+            4,
+            "",
+            "",
+            8,
+            "",
+            3,
+            "",
+            "",
+            1
+          ],
+          [
+            7,
+            "",
+            "",
+            "",
+            2,
+            "",
+            "",
+            "",
+            6
+          ],
+          [
+            "",
+            6,
+            "",
+            "",
+            "",
+            "",
+            2,
+            8,
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            4,
+            1,
+            9,
+            "",
+            "",
+            5
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            8,
+            "",
+            "",
+            7,
+            9
+          ]
+        ]
+      },
+      "desktop": {
+        "modo": "reserva",
+        "height": 400,
+        "texto": "Espacio reservado para juegos. Proyecto en fase de evaluación"
+      }
+    }
+  },
+  "portadaSeccion": {
+    "titulo": "Nombre sección",
+    "primera": {
+      "pagina": 1,
+      "totalPaginas": 2,
+      "ruta": "/portada-seccion",
+      "principal": {
+        "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+        "summary": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure",
+        "foto": {
+          "src": "/fotos-muestra/home/politica-manifestacion-congreso.webp",
+          "alt": "Mujer en una manifestación frente al Congreso argentino"
+        },
+        "author": "Daniel Calivares",
+        "category": "Tema del día"
+      },
+      "notas": [
+        {
+          "id": "muestra-1",
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "summary": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-desfile.webp",
+            "alt": "Participantes de un desfile tradicional en Mendoza"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-2",
+          "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "summary": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-mercado.webp",
+            "alt": "Feriante en un mercado de Mendoza"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-3",
+          "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "summary": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-manifestacion-congreso.webp",
+            "alt": "Mujer en una manifestación frente al Congreso argentino"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-4",
+          "title": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "summary": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-mercado-san-telmo.webp",
+            "alt": "Visitantes en el mercado de San Telmo, Buenos Aires"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-5",
+          "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+          "summary": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur",
+          "foto": {
+            "src": "/fotos-muestra/home/apertura-cosecha-vinedo.webp",
+            "alt": "Trabajador cosechando uvas en un viñedo de Mendoza, con la cordillera de fondo"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-6",
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "summary": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-recoleta.webp",
+            "alt": "Personas en la feria de Recoleta, Buenos Aires"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-7",
+          "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+          "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud",
+          "foto": {
+            "src": "/fotos-muestra/home/crimen-oficial-policia.webp",
+            "alt": "Oficial de la Policía de la Ciudad en Buenos Aires"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-8",
+          "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+          "summary": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-futbolista.webp",
+            "alt": "Futbolista en un partido local argentino"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-9",
+          "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+          "summary": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt iam",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-desfile.webp",
+            "alt": "Participantes de un desfile tradicional en Mendoza"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-10",
+          "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+          "summary": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-mercado.webp",
+            "alt": "Feriante en un mercado de Mendoza"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        }
+      ],
+      "anuncios": {
+        "mobile": [
+          {
+            "width": 300,
+            "height": 250,
+            "etiqueta": "Publicidad",
+            "modo": "reserva"
+          }
+        ],
+        "desktop": [
+          {
+            "width": 300,
+            "height": 250,
+            "etiqueta": "Publicidad",
+            "modo": "reserva"
+          },
+          {
+            "width": 300,
+            "height": 250,
+            "etiqueta": "Publicidad",
+            "modo": "reserva"
+          }
+        ]
+      }
+    },
+    "siguiente": {
+      "pagina": 2,
+      "totalPaginas": 2,
+      "ruta": "/portada-seccion?pagina=2",
+      "principal": null,
+      "notas": [
+        {
+          "id": "muestra-11",
+          "title": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, ac consequuntur",
+          "summary": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur, excepteur sint occaecat cupidatat non proident sunt culpa",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-manifestacion-congreso.webp",
+            "alt": "Mujer en una manifestación frente al Congreso argentino"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-12",
+          "title": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit ea laboriosam",
+          "summary": "At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-mercado-san-telmo.webp",
+            "alt": "Visitantes en el mercado de San Telmo, Buenos Aires"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-13",
+          "title": "Quis vel eum iure reprehenderit qui in ea voluptate velit esse nihil molestiae consequatur",
+          "summary": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae itaque",
+          "foto": {
+            "src": "/fotos-muestra/home/apertura-cosecha-vinedo.webp",
+            "alt": "Trabajador cosechando uvas en un viñedo de Mendoza, con la cordillera de fondo"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-14",
+          "title": "At vero eos et accusamus et odio dignissimos ducimus qui blanditiis praesentium voluptatum",
+          "summary": "Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus omnis voluptas saepe assumenda est",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-recoleta.webp",
+            "alt": "Personas en la feria de Recoleta, Buenos Aires"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-15",
+          "title": "Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet",
+          "summary": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur",
+          "foto": {
+            "src": "/fotos-muestra/home/crimen-oficial-policia.webp",
+            "alt": "Oficial de la Policía de la Ciudad en Buenos Aires"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-16",
+          "title": "Itaque rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias",
+          "summary": "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat",
+          "foto": {
+            "src": "/fotos-muestra/home/ovacion-futbolista.webp",
+            "alt": "Futbolista en un partido local argentino"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-17",
+          "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt",
+          "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-desfile.webp",
+            "alt": "Participantes de un desfile tradicional en Mendoza"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-18",
+          "title": "Dolor sit amet consectetur, adipisicing elit, sed eiusmod tempor incidunt ut labore magna",
+          "summary": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis",
+          "foto": {
+            "src": "/fotos-muestra/home/principales-feria-mercado.webp",
+            "alt": "Feriante en un mercado de Mendoza"
+          },
+          "author": "Facundo García",
+          "category": "Sociedad"
+        },
+        {
+          "id": "muestra-19",
+          "title": "Consectetur adipiscing elit, integer posuere erat a ante venenatis dapibus posuere aliquet",
+          "summary": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt iam",
+          "foto": {
+            "src": "/fotos-muestra/home/politica-manifestacion-congreso.webp",
+            "alt": "Mujer en una manifestación frente al Congreso argentino"
+          },
+          "author": "Sara González",
+          "category": "En foco"
+        },
+        {
+          "id": "muestra-20",
+          "title": "Sed ut perspiciatis unde omnis iste error sit voluptatem accusantium doloremque laudantium",
+          "summary": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem vel eum iure",
+          "foto": {
+            "src": "/fotos-muestra/home/sociedad-mercado-san-telmo.webp",
+            "alt": "Visitantes en el mercado de San Telmo, Buenos Aires"
+          },
+          "author": "Soledad Segade",
+          "category": "Sociedad"
+        }
+      ],
+      "anuncios": {
+        "mobile": [],
+        "desktop": [
+          {
+            "width": 300,
+            "height": 250,
+            "etiqueta": "Publicidad",
+            "modo": "reserva"
+          },
+          {
+            "width": 300,
+            "height": 250,
+            "etiqueta": "Publicidad",
+            "modo": "reserva"
+          }
+        ]
+      }
+    }
+  }
+}

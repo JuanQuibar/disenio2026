@@ -7,6 +7,8 @@ orden. Para trabajar en la interfaz, consultar también [DESIGN.md](../DESIGN.md
 
 Documentos de consulta según la tarea:
 
+- [HANDOFF.md](../HANDOFF.md) reúne los recorridos para web y app. Los
+  [ejemplos JSON](./ejemplos-handoff.json) acompañan sus fichas.
 - [CATALOGO_FORMATOS_PORTADA.md](../CATALOGO_FORMATOS_PORTADA.md): formatos y
   acuerdos editoriales de la home aprobada.
 - [PORTADA_SECCION.md](../PORTADA_SECCION.md): composición, medidas y alcance

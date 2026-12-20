@@ -1,11 +1,12 @@
+import { coverageSample } from "@/app/content/home-coverage-sample";
 import { fetchPexelsVideoById } from "@/app/services/fetchs";
 import { MuyDestacada } from "./muy-destacada";
 
 export async function MuyDestacadaWrapper() {
-  const videos = await fetchPexelsVideoById(34634812);
-  if (videos.length === 0) {
+  const [videoUrl] = await fetchPexelsVideoById(coverageSample.pexelsVideoId);
+  if (!videoUrl) {
     return null;
   }
 
-  return <MuyDestacada videoUrl={videos[0]} />;
+  return <MuyDestacada story={coverageSample.story} videoUrl={videoUrl} />;
 }

@@ -1,12 +1,5 @@
 import { EditorialImage } from "@/app/components/editorial-image";
-
-interface OpinionCardProps {
-  author: string;
-  imageSrc: string;
-  title: string;
-  desktopKicker: string;
-  desktopTitle: string;
-}
+import type { OpinionStory } from "@/app/content/home-section-samples";
 
 export function OpinionCard({
   author,
@@ -14,7 +7,7 @@ export function OpinionCard({
   title,
   desktopKicker,
   desktopTitle,
-}: OpinionCardProps) {
+}: OpinionStory) {
   return (
     <article className="opinion-card flex h-full flex-col items-center rounded-md border border-gray-200 bg-white p-4 text-center shadow-sm transition-shadow duration-300 hover:shadow-md">
       <div className="opinion-card-avatar relative mb-3 h-20 w-20 lg:h-24 lg:w-24">
@@ -29,13 +22,13 @@ export function OpinionCard({
       </div>
 
       <div className="opinion-card-copy flex flex-col items-center justify-start gap-2">
-        <span className="opinion-card-author font-sans text-xs font-bold tracking-wider text-[#1c69a8]">
+        <span className="opinion-card-author font-sans text-byline-opinion-mobile text-[#1c69a8]">
           {author}
         </span>
         <span className="opinion-card-kicker hidden lg:block">
           {desktopKicker}
         </span>
-        <h3 className="opinion-card-title line-clamp-4 font-serif text-base italic leading-tight text-gray-900">
+        <h3 className="opinion-card-title line-clamp-4 font-serif text-headline-opinion-mobile italic text-gray-900">
           <span className="lg:hidden">{title}</span>
           <span className="hidden lg:inline">“{desktopTitle}”</span>
         </h3>

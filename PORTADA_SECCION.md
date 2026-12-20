@@ -7,7 +7,8 @@ de composición en 1024 px. «Nombre sección» es un rótulo de muestra: la maq
 no permite elegir todavía una sección real.
 
 La ruta en ejecución es la referencia visual vigente. Esta ficha registra las
-medidas y el alcance funcional aprobados.
+medidas y el alcance funcional aprobados. El pie de página sigue pendiente de
+diseño y será común a todas las páginas del sitio.
 
 ## Composición compartida
 
@@ -43,9 +44,9 @@ medidas y el alcance funcional aprobados.
 
 ## Mobile · hasta 1023 px
 
-- El marco usa carbón `#111827`, como la home `/`; el header y footer usan
-  `#0b1320`. Las tarjetas siguen blancas. Los titulares usan `#111827` y la
-  bajada de la nota principal `#374151`.
+- El marco usa carbón `#111827`, como la home `/`, y el header usa `#0b1320`.
+  Las tarjetas siguen blancas. Los titulares usan `#111827` y la bajada de la
+  nota principal `#374151`.
 - El contenedor blanco que une cabezal y notas comienza **16 px debajo** de la
   línea blanca del header, como la tarjeta LIVE de la home. Mantiene 8 px de
   margen lateral.

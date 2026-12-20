@@ -29,7 +29,7 @@ export function VideoContenedor({
         {titulo}
       </h3>
 
-      <div className="video-section-panel p-2 bg-white rounded-lg shadow-md lg:p-5">
+      <div className="video-section-panel p-2 bg-white rounded-panel shadow-editorial-panel lg:p-5">
         {header}
         {children}
       </div>

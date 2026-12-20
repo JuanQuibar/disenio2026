@@ -86,13 +86,13 @@ export function PortadaSeccion({
             </h1>
           </header>
 
-          <div className="section-front__politica-mobile editorial-lead-list-content p-2 pb-4 bg-white rounded-lg shadow-md flex flex-col gap-2">
+          <div className="section-front__politica-mobile editorial-lead-list-content p-2 pb-4 bg-white rounded-panel shadow-editorial-panel flex flex-col gap-2">
             {isFirstPage && (
               <>
                 <div className="editorial-lead-list-main">
                   <PoliticaPrincipal
-                    foto={leadDesktopImage}
-                    content={{
+                    story={{
+                      foto: leadDesktopImage,
                       title: lead.desktopTitle,
                       summary: lead.desktopSummary,
                       author: lead.desktopAuthor,
@@ -114,8 +114,8 @@ export function PortadaSeccion({
             )}
             <div className="editorial-lead-list-side">
               <PoliticaListado
-                fotos={stories.map((story) => story.image)}
-                items={stories.map((story) => ({
+                stories={stories.map((story) => ({
+                  foto: story.image,
                   title: story.desktopTitle,
                   category: story.category,
                   author: story.desktopAuthor,

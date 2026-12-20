@@ -1,18 +1,9 @@
 import { PoliticaPrincipal } from "./politica-principal";
 import { PoliticaListado } from "./politica-listado";
-import { fetchFotos } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
+import { politicaSample } from "@/app/content/home-lead-list-samples";
 import { EditorialLeadListLayout } from "@/app/components/news-shared/editorial-lead-list-layout";
 
-export async function PoliticaWrapper() {
-  const fotos = await fetchFotos();
-  const fotosPolitica = fotos.slice(6, 11);
-
-  const principalFoto = fotosPolitica[0];
-  const listaFotos = fotosPolitica.slice(1, 5);
-
-  if (!principalFoto) return null;
-
+export function PoliticaWrapper() {
   return (
     <EditorialLeadListLayout
       id="politica"
@@ -20,8 +11,8 @@ export async function PoliticaWrapper() {
       mobileTitle="Política"
       desktopTitle="Política & Gobierno"
       desktopMeta="Legislatura y Poder Ejecutivo"
-      lead={<PoliticaPrincipal foto={editorialPhotos.politica} />}
-      list={<PoliticaListado fotos={listaFotos} />}
+      lead={<PoliticaPrincipal story={politicaSample.lead} />}
+      list={<PoliticaListado stories={politicaSample.list} />}
     />
   );
 }

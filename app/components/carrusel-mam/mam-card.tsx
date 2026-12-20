@@ -73,7 +73,7 @@ export function MamCard({
       className="mam-card w-full max-w-sm mx-auto"
       data-playing={isPlaying ? "true" : "false"}
     >
-      <div className="mam-card-media relative w-full aspect-9/16 overflow-hidden rounded-md border border-gray-900 bg-black shadow-md transition-shadow duration-300 hover:shadow-lg">
+      <div className="mam-card-media relative w-full aspect-9/16 overflow-hidden rounded-card border border-gray-900 bg-black shadow-editorial-panel transition-shadow duration-300 hover:shadow-editorial-raised">
         <video
           ref={videoRef}
           src={video.videoUrl}

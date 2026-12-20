@@ -13,7 +13,7 @@ export function ChatBotWrapper() {
           {" "}
           chat vox dei
         </h3>
-        <div className="chat-panel p-2 bg-white rounded-lg shadow-md">
+        <div className="chat-panel p-2 bg-white rounded-panel shadow-editorial-panel">
           <div className="chat-desktop-header">
             <div className="chat-desktop-heading">
               <ChatBubbleLeftRightIcon

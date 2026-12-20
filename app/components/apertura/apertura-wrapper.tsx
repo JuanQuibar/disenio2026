@@ -1,15 +1,7 @@
-import { fetchFotos } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
+import { aperturaSample } from "@/app/content/home-editorial-samples";
 import { AperturaCard } from "./apertura-card";
 
-export async function AperturaWrapper() {
-  const fotos = await fetchFotos();
-  const fotoApertura = fotos.slice(39, 40);
-
-  if (!fotoApertura[0]) {
-    return null;
-  }
-
+export function AperturaWrapper() {
   return (
     <>
       <div
@@ -21,7 +13,7 @@ export async function AperturaWrapper() {
           {" "}
           apertum
         </h3>
-        <div className="news-opening-card p-2 pb-4 bg-white rounded-lg shadow-md">
+        <div className="news-opening-card p-2 pb-4 bg-white rounded-panel shadow-editorial-panel">
           <div className="news-opening-desktop-header" aria-hidden="true">
             <div className="news-opening-desktop-header-main">
               <span className="news-opening-desktop-header-marker" />
@@ -31,7 +23,7 @@ export async function AperturaWrapper() {
               EDICIÓN CENTRAL
             </span>
           </div>
-          <AperturaCard foto={editorialPhotos.apertura} />
+          <AperturaCard story={aperturaSample} />
         </div>
       </div>
     </>

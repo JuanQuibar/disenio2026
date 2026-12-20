@@ -1,9 +1,9 @@
 # Instrucciones para agentes
 
-Prototipo responsive de rediseño de **Diario UNO**. Next.js 16 · React 19 ·
-Tailwind CSS 4 · Swiper. El look and feel y la portada `/` están aprobados;
-quedan por diseñar otras páginas públicas. El proveedor del CMS implementará
-más adelante el producto en su propia tecnología.
+Prototipo responsive de **Diario UNO** en Next.js 16, React 19, Tailwind CSS 4
+y Swiper. Es la referencia de diseño para Dos al Cubo (web mobile y desktop)
+y para el desarrollo de la app nativa (mobile). Las pantallas aprobadas y las
+pendientes están en [PROGRESS.md](./PROGRESS.md).
 
 ## Antes de trabajar, leer en este orden
 
@@ -36,10 +36,10 @@ y un índice; las guías vigentes están en la raíz del repositorio.
   composición. `page.tsx` no importa cards, carruseles ni servicios para
   resolver datos. Los componentes puramente presentacionales pueden entrar
   directamente; si empiezan a obtener datos, necesitan wrapper.
-- **Mobile-first con desktop vigente.** `/` y `/opcion` comparten mobile y
-  presentan desktop desde 1024 px. Conservar un único árbol y los puntos de
-  extensión responsive. La home `/` es la referencia aprobada para páginas
-  nuevas; `/opcion` es secundaria y `/detalle-nota` es un borrador revisable.
+- **Mobile-first con desktop vigente.** La home `/` presenta desktop desde
+  1024 px. Conservar un único árbol y los puntos de extensión responsive. La
+  home `/` es la referencia aprobada para páginas nuevas. `/detalle-nota` es
+  un borrador revisable.
 - **Fuentes vacías sin sección.** Ante un error de red o API key faltante,
   los servicios devuelven `[]` y registran el fallo sin lanzar excepciones.
   El wrapper devuelve `null` y no deja un contenedor vacío permanente.
@@ -51,6 +51,10 @@ y un índice; las guías vigentes están en la raíz del repositorio.
 - **Contenido de muestra.** Los textos, fotografías editoriales y anuncios de
   la maqueta no son contenido final. MAM, Shorts y algunos widgets consultan
   servicios externos; identificar siempre qué datos e interacciones son reales.
+- **Fotos de muestra para páginas nuevas.** Usar el material que aporte Diario
+  UNO y completar la selección con Pexels. Guardar las fotos elegidas en
+  `public/fotos-muestra/<pagina>/` y cargar esas copias en la maqueta. Seguir la
+  [regla de selección y guardado](./DESIGN.md#fotos-de-muestra-para-páginas-nuevas).
 - **Calibración tipográfica en todas las pruebas editoriales.** Alternar títulos
   y bajadas desde `app/content/typography-calibration.ts` mediante sus helpers,
   también al diseñar detalles y portadas de sección. Probar los textos largos
@@ -59,6 +63,10 @@ y un índice; las guías vigentes están en la raíz del repositorio.
   pero las tecnologías, APIs y pantallas internas del proveedor aún no están
   definidas. Diseñar cada página pública pendiente sin convertir una propuesta
   visual en requisito técnico no aprobado.
+- **Aprobación visual.** Las pantallas nuevas y las que siguen en revisión se
+  muestran primero en el navegador compartido. La aprobación explícita del
+  usuario habilita documentar el diseño, hacer commit y hacer push. Para
+  refactorizar una vista aprobada, comprobar paridad visual en cada tramo.
 
 ## Navegador compartido de pruebas
 

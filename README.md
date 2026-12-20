@@ -9,12 +9,22 @@ Más adelante, el proveedor del CMS reconstruirá el producto en su propia
 tecnología. Este repositorio es una referencia de diseño, no una implementación
 de producción ni una especificación del stack del proveedor.
 
+## Handoff para los equipos
+
+La primera entrega reúne la home y la portada de sección general. Cada
+recorrido indica qué revisar en el prototipo, dónde están las reglas de
+diseño y cómo leer los ejemplos de datos.
+
+- **Dos al Cubo** para implementar la web en mobile y desktop. [Recorrido web](./HANDOFF.md#dos-al-cubo--web)
+- **React Native** para implementar las pantallas mobile de la app. [Recorrido mobile](./HANDOFF.md#react-native--app-mobile)
+- **Datos de presentación** para consultar los campos y ejemplos de los
+  bloques. [Fichas](./HANDOFF.md#datos-de-presentación-de-la-home) · [Ejemplos JSON](./docs/ejemplos-handoff.json)
+
 ## Rutas actuales
 
 | Ruta | Estado |
 |---|---|
 | `/` | Portada aprobada en mobile y desktop. Composición editorial 8/4 desde 1024 px. |
-| `/opcion` | Variante anterior de la home; referencia secundaria. |
 | `/detalle-nota` | Borrador revisable de nota común. |
 | `/portada-seccion` | Portada de sección genérica aprobada en mobile y desktop; [ficha visual](./PORTADA_SECCION.md). |
 | `/deportes` | Propuesta de portada de Ovación: desktop en calibración; falta diseñar mobile. [Ficha visual](./DEPORTES.md). |
@@ -24,11 +34,11 @@ Las otras páginas del inventario aún no tienen ruta propia. Las antiguas
 
 ## Requisitos y arranque
 
-- Node.js 20 o superior
+- Node.js 20.9.0 o superior
 - npm
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -37,23 +47,21 @@ instancia si ya hay una en ejecución.
 
 ## Variables de entorno
 
-Crear `.env.local` en la raíz del proyecto con las claves disponibles:
-
-```dotenv
-NEXT_PUBLIC_PEXELS_API_KEY=...
-NEXT_PUBLIC_YOUTUBE_API_KEY=...
-```
+En una instalación nueva, usar [`.env.example`](./.env.example) como
+plantilla para `.env.local` en la raíz del proyecto y completar las claves
+disponibles.
 
 | Variable | Uso en el prototipo | Si falta |
 |---|---|---|
-| `NEXT_PUBLIC_PEXELS_API_KEY` | Fotos de muestra y videos Branded | Los módulos dependientes se omiten. |
+| `NEXT_PUBLIC_PEXELS_API_KEY` | Videos de EN VIVO, Branded y Senatus | EN VIVO y Branded se omiten. Senatus muestra una foto de respaldo. |
 | `NEXT_PUBLIC_YOUTUBE_API_KEY` | Playlist de Shorts | Shorts se omite. |
 
-MAM consulta una playlist pública y no necesita clave. Los servicios de Pexels
-y YouTube devuelven listas vacías ante falta de clave o fallo de red; los
-wrappers no renderizan secciones sin datos. `.env.local` está ignorado por Git:
-no incluir credenciales en el repositorio. Reiniciar el servidor tras cambiar
-las variables.
+Las fotos de la home y de la sección general se sirven desde
+`public/fotos-muestra/home/`. MAM consulta una playlist pública. Los servicios
+de Pexels y YouTube devuelven listas vacías ante falta de clave o fallo de red.
+El prototipo omite los módulos que se quedan sin contenido disponible.
+Guardar las claves en `.env.local`, que queda fuera de Git. Reiniciar el
+servidor tras cambiar las variables.
 
 ## Comandos
 
@@ -77,6 +85,8 @@ Leer en este orden al retomar el trabajo:
 
 Además:
 
+- [tokens.json](./tokens.json): colores, tipografía editorial, anchos, márgenes,
+  separaciones, bordes redondeados y sombras de las pantallas aprobadas.
 - [CATALOGO_FORMATOS_PORTADA.md](./CATALOGO_FORMATOS_PORTADA.md): 15 formatos,
   capturas y acuerdos editoriales de la portada para el futuro traspaso.
 - [PORTADA_SECCION.md](./PORTADA_SECCION.md): composición, medidas y alcance

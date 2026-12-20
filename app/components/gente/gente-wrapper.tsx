@@ -1,17 +1,7 @@
 import { GenteListado } from "./gente-card";
-import { fetchFotos } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
+import { genteSamples } from "@/app/content/home-section-samples";
 
-export async function GenteWrapper() {
-  const fotos = await fetchFotos();
-  const fotosGente = fotos
-    .slice(16, 22)
-    .map((foto, index) => editorialPhotos.gente[index] ?? foto);
-
-  if (fotosGente.length === 0) {
-    return null;
-  }
-
+export function GenteWrapper() {
   return (
     <>
       <div
@@ -36,8 +26,8 @@ export async function GenteWrapper() {
             Personajes &amp; Retratos
           </span>
         </div>
-        <div className="news-portrait-grid p-2 pb-4 bg-white rounded-lg shadow-md">
-          <GenteListado fotos={fotosGente} />
+        <div className="news-portrait-grid p-2 pb-4 bg-white rounded-panel shadow-editorial-panel">
+          <GenteListado stories={genteSamples} />
         </div>
       </div>
     </>

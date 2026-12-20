@@ -1,28 +1,15 @@
 import { EditorialImage } from "@/app/components/editorial-image";
 import { PencilIcon } from "@heroicons/react/16/solid";
-import {
-  getCalibrationSummary,
-  getCalibrationTitle,
-} from "@/app/content/typography-calibration";
+import type { OvacionLeadStory } from "@/app/content/home-section-samples";
 
-const story = {
-  title: getCalibrationTitle(8),
-  summary: getCalibrationSummary(8),
-  author: "Analía Doña",
-};
-
-interface OvacionPrincipalProps {
-  foto: { src: string; alt: string };
-}
-
-export function OvacionPrincipal({ foto }: OvacionPrincipalProps) {
+export function OvacionPrincipal({ story }: { story: OvacionLeadStory }) {
   return (
     <div className="news-ovacion-principal mb-2">
       <div className="news-ovacion-main-image relative aspect-[4/3] w-full overflow-hidden rounded-md mb-2">
         <EditorialImage
           desktopSizes="(max-width: 1360px) 65vw, 840px"
-          src={foto.src}
-          alt={foto.alt}
+          src={story.foto.src}
+          alt={story.foto.alt}
           fill
           className="object-cover"
           sizes="(max-width: 768px) 100vw, 50vw"
@@ -30,9 +17,9 @@ export function OvacionPrincipal({ foto }: OvacionPrincipalProps) {
       </div>
       <div className="">
         <p className="news-ovacion-kicker hidden lg:block">
-          INDEPENDIENTE RIVADAVIA
+          {story.kicker}
         </p>
-        <h2 className="font-sans font-bold text-lg leading-snug text-gray-900 mb-1">
+        <h2 className="font-sans text-headline-sports-mobile text-gray-900 mb-1">
           {story.title}
         </h2>
 
@@ -42,7 +29,7 @@ export function OvacionPrincipal({ foto }: OvacionPrincipalProps) {
 
         <div className="news-ovacion-byline flex items-center gap-1">
           <PencilIcon className="w-3 h-3 text-gray-500" />
-          <p className="font-sans font-bold text-gray-500 uppercase text-[8px]">
+          <p className="font-sans text-byline-compact text-gray-500 uppercase">
             {story.author}
           </p>
         </div>

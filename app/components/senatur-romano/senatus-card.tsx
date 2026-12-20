@@ -1,30 +1,25 @@
 "use client";
 
 import { EditorialImage } from "@/app/components/editorial-image";
+import type { SenatusStory } from "@/app/content/home-participation-samples";
 import { PencilIcon } from "@heroicons/react/16/solid";
 import { useRef, useEffect } from "react";
-import {
-  getCalibrationSummary,
-  getCalibrationTitle,
-} from "@/app/content/typography-calibration";
 
-interface SenatusCardProps {
-  mediaType: "video" | "image";
-  mediaSrc: string;
-  contentIndex: number;
-  alt?: string;
-}
+type SenatusMedia =
+  | { kind: "video"; src: string }
+  | { kind: "image"; src: string; alt: string };
 
 export function SenatusCard({
-  mediaType,
-  mediaSrc,
-  contentIndex,
-  alt = "Senatus Romano",
-}: SenatusCardProps) {
+  media,
+  story,
+}: {
+  media: SenatusMedia;
+  story: SenatusStory;
+}) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
-    if (mediaType === "video" && videoRef.current) {
+    if (media.kind === "video" && videoRef.current) {
       const video = videoRef.current;
       video.muted = true;
 
@@ -51,15 +46,15 @@ export function SenatusCard({
         observer.disconnect();
       };
     }
-  }, [mediaType]);
+  }, [media.kind]);
 
   return (
     <article className="senatus-card mb-2">
       <div className="senatus-card-media relative aspect-[3/2] w-full overflow-hidden rounded-md mb-2 bg-gray-100">
-        {mediaType === "video" ? (
+        {media.kind === "video" ? (
           <video
             ref={videoRef}
-            src={mediaSrc}
+            src={media.src}
             loop
             muted
             playsInline
@@ -69,8 +64,8 @@ export function SenatusCard({
         ) : (
           <EditorialImage
             desktopSizes="(max-width: 1360px) 30vw, 340px"
-            src={mediaSrc}
-            alt={alt}
+            src={media.src}
+            alt={media.alt}
             fill
             className="senatus-card-visual object-cover"
             sizes="(max-width: 1023px) 100vw, 30vw"
@@ -78,18 +73,18 @@ export function SenatusCard({
         )}
       </div>
       <div className="senatus-card-copy">
-        <h2 className="senatus-card-title font-serif text-lg leading-snug text-gray-900 mb-1">
-          {getCalibrationTitle(contentIndex + 5)}
+        <h2 className="senatus-card-title font-serif text-headline-lead-mobile text-gray-900 mb-1">
+          {story.title}
         </h2>
 
         <p className="senatus-card-summary font-sans bajada mb-2">
-          {getCalibrationSummary(contentIndex + 5)}
+          {story.summary}
         </p>
 
         <div className="senatus-card-author flex items-center gap-1">
           <PencilIcon className="w-3 h-3 text-gray-500" />
-          <p className="font-sans font-bold text-gray-500 uppercase text-[8px]">
-            Marcus Aurelius
+          <p className="font-sans text-byline-compact text-gray-500 uppercase">
+            {story.author}
           </p>
         </div>
       </div>

@@ -1,19 +1,10 @@
 import { SenatusCard } from "./senatus-card";
-import { fetchVideosPaisaje, fetchFotos } from "@/app/services/fetchs";
+import { senatusSample } from "@/app/content/home-participation-samples";
+import { fetchVideosPaisaje } from "@/app/services/fetchs";
 
 export async function SenatusWrapper() {
-  const [videos, fotos] = await Promise.all([
-    fetchVideosPaisaje(),
-    fetchFotos(),
-  ]);
-
-  const videoSrc = videos[0] || "";
-  const fotoSenatus = fotos.slice(27, 28);
-  const imageSrc = fotoSenatus[0];
-
-  if (!videoSrc && !imageSrc) {
-    return null;
-  }
+  const [videoSrc] = await fetchVideosPaisaje();
+  const { videoStory, imageStory, videoFallback, photo } = senatusSample;
 
   return (
     <section
@@ -43,27 +34,20 @@ export async function SenatusWrapper() {
         <span>OBSERVATORIO CUYO</span>
       </div>
 
-      <div className="senatus-panel p-2 pb-4 bg-white rounded-lg shadow-md flex flex-col gap-2">
-        {videoSrc && (
-          <SenatusCard
-            mediaType="video"
-            mediaSrc={videoSrc}
-            contentIndex={0}
-          />
-        )}
-
-        {videoSrc && imageSrc && (
-          <div className="senatus-divider border-t border-gray-200 my-1"></div>
-        )}
-
-        {imageSrc && (
-          <SenatusCard
-            mediaType="image"
-            mediaSrc={imageSrc.src}
-            contentIndex={1}
-            alt={imageSrc.alt}
-          />
-        )}
+      <div className="senatus-panel p-2 pb-4 bg-white rounded-panel shadow-editorial-panel flex flex-col gap-2">
+        <SenatusCard
+          story={videoStory}
+          media={
+            videoSrc
+              ? { kind: "video", src: videoSrc }
+              : { kind: "image", src: videoFallback.src, alt: videoFallback.alt }
+          }
+        />
+        <div className="senatus-divider border-t border-gray-200 my-1"></div>
+        <SenatusCard
+          story={imageStory}
+          media={{ kind: "image", src: photo.src, alt: photo.alt }}
+        />
       </div>
     </section>
   );

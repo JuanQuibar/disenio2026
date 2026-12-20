@@ -2,37 +2,9 @@ import Image from "next/image";
 import { OvacionPrincipal } from "./ovacion-principal";
 import { OvacionListado } from "./ovacion-listado";
 import { OvacionAgenda } from "./ovacion-agenda";
-import { fetchDeportes } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
+import { ovacionSample } from "@/app/content/home-section-samples";
 
-const tickerItems = [
-  {
-    kicker: "INDEPENDIENTE RIVADAVIA",
-    text: "prepara su próximo desafío",
-  },
-  {
-    kicker: "COPA ARGENTINA",
-    text: "se define el cuadro de la nueva ronda",
-  },
-  {
-    kicker: "MERCADO DE PASES",
-    text: "últimas novedades de los equipos mendocinos",
-  },
-  {
-    kicker: "LIGA PROFESIONAL",
-    text: "resultados y posiciones actualizadas",
-  },
-] as const;
-
-export async function OvacionWrapper() {
-  const fotos = await fetchDeportes();
-  const fotoPrincipal = fotos[0];
-  const fotosListado = fotos.slice(1, 5);
-
-  if (!fotoPrincipal) {
-    return null;
-  }
-
+export function OvacionWrapper() {
   return (
     <section
       id="ovacion"
@@ -63,7 +35,7 @@ export async function OvacionWrapper() {
                 className="news-ovacion-ticker-group"
                 aria-hidden={duplicate || undefined}
               >
-                {tickerItems.map((item) => (
+                {ovacionSample.ticker.map((item) => (
                   <span
                     key={`${duplicate ? "copy" : "original"}-${item.kicker}`}
                     className="news-ovacion-ticker-item"
@@ -79,15 +51,15 @@ export async function OvacionWrapper() {
         </aside>
       </div>
 
-      <div className="news-ovacion-card p-2 mt-2 bg-white rounded-lg shadow-md">
+      <div className="news-ovacion-card p-2 mt-2 bg-white rounded-panel shadow-editorial-panel">
         <OvacionAgenda />
         <div className="news-ovacion-content">
           <div className="news-ovacion-main">
-            <OvacionPrincipal foto={editorialPhotos.ovacion} />
+            <OvacionPrincipal story={ovacionSample.lead} />
           </div>
           <div className="news-ovacion-divider my-2 border-t border-gray-200"></div>
           <div className="news-ovacion-list">
-            <OvacionListado fotos={fotosListado} />
+            <OvacionListado stories={ovacionSample.list} />
           </div>
         </div>
       </div>

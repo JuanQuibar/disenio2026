@@ -22,11 +22,9 @@ const HEADER_NAV_ITEMS = [
 ] as const;
 
 export default function Nav({
-  homeHref = "/",
   activeHome = true,
   activeSports = false,
 }: {
-  homeHref?: string;
   activeHome?: boolean;
   activeSports?: boolean;
 } = {}) {
@@ -47,7 +45,7 @@ export default function Nav({
           return (
             <Link
               key={item.label}
-              href={isHome ? homeHref : item.href}
+              href={item.href}
               className={`site-nav__item${(isHome && activeHome) || (!isHome && activeSports) ? " site-nav__item--active" : ""}`}
             >
               {content}

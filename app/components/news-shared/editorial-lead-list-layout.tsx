@@ -6,7 +6,7 @@ interface EditorialLeadListLayoutProps {
   mobileTitle: string;
   desktopTitle: string;
   desktopMeta: string;
-  tone?: "default" | "crime" | "society";
+  tone?: "default" | "crime";
   mobile?: ReactNode;
   lead: ReactNode;
   list: ReactNode;
@@ -51,7 +51,7 @@ export function EditorialLeadListLayout({
         </span>
       </div>
 
-      <div className="editorial-lead-list-content p-2 pb-4 bg-white rounded-lg shadow-md flex flex-col gap-2">
+      <div className="editorial-lead-list-content p-2 pb-4 bg-white rounded-panel shadow-editorial-panel flex flex-col gap-2">
         <div className="editorial-lead-list-main">{lead}</div>
         <div className="editorial-lead-list-divider border-t border-gray-200 my-1" />
         <div className="editorial-lead-list-side">{list}</div>

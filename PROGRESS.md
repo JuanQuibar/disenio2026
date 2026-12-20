@@ -8,37 +8,65 @@
 > arquitectura, [README.md](./README.md) para ejecutar el prototipo y
 > [DESIGN.md](./DESIGN.md) antes de trabajar en una interfaz.
 
-## Estado actual — 2026-11-06
+## Estado actual — 2026-12-20
 
 El **look and feel y la estructura de la portada están aprobados**. La
 portada vigente es `/`, responsive y consolidada en mobile y desktop. Desde
-1024 px usa la composición editorial 8/4; la experiencia mobile es compartida
-con `/opcion`. Esta última ruta conserva una variante anterior de la home como
-**referencia secundaria** y no define el diseño de las páginas nuevas.
+1024 px usa la composición editorial 8/4. La antigua dirección `/opcion`
+redirige a `/`.
 
-La próxima etapa del prototipo es diseñar y ajustar las demás páginas públicas.
+La migración del sitio está aprobada. El repositorio pasa a servir de referencia
+para el equipo web de Dos al Cubo y para la desarrolladora de React Native, que
+tomará como referencia la versión mobile. El diseño de las demás páginas
+públicas continúa en paralelo.
 La portada de sección genérica `/portada-seccion` quedó **aprobada en desktop y
 mobile**. `/detalle-nota` ya existe, pero su composición es un **borrador
 revisable**, no un detalle aprobado. La portada de Ovación ya tiene una
 **propuesta en `/deportes`**: su desktop está en calibración y falta diseñar la
 versión mobile. La composición que se ve en mobile es provisoria. La página
 sigue sin aprobación.
+
+El pie de página actual es provisional. Su diseño está pendiente y será
+compartido por todas las páginas.
+
 Las demás familias pendientes aún no tienen ruta ni diseño en este repositorio.
 No hay un orden obligatorio: se elige la próxima pantalla según la necesidad de
 cada sesión.
 
-Cuando las páginas estén diseñadas y aprobadas, el proveedor del CMS recibirá el
-repositorio como referencia para reconstruir el producto en su tecnología,
-incluidos frontend, backend e interfaz editorial. Este código es un prototipo de
-diseño, no la implementación de producción. No se conoce ni se presupone el
-stack del proveedor.
+La primera entrega de referencia abarcará las páginas aprobadas. Sus colores
+compartidos, los [estilos tipográficos editoriales](./DESIGN.md#tipografía-editorial),
+los [anchos, márgenes y separaciones de grilla](./DESIGN.md#anchos-y-separaciones)
+y los [bordes redondeados y sombras](./DESIGN.md#bordes-redondeados-y-sombras)
+están en [tokens.json](./tokens.json). Las páginas nuevas siguen la
+[regla de selección y guardado de fotos](./DESIGN.md#fotos-de-muestra-para-páginas-nuevas).
+La home y la sección general usan una selección fija de fotos de muestra
+guardadas en el proyecto. [Apertura y Principales](./app/content/home-editorial-samples.ts),
+[Principal + cuatro](./app/content/home-lead-list-samples.ts),
+[Gente, Opinión, Ovación y Últimas Noticias](./app/content/home-section-samples.ts),
+[EN VIVO](./app/content/home-coverage-sample.ts) y
+[Senatus y Encuesta](./app/content/home-participation-samples.ts)
+reciben su contenido de muestra a través de sus wrappers.
+[HANDOFF.md](./HANDOFF.md) reúne las fichas para ambos equipos y las reglas
+de presentación, con [ejemplos de los 15 formatos](./docs/ejemplos-handoff.json)
+y de las dos páginas de la sección general. El repositorio incluye una
+[plantilla de configuración](./.env.example) para instalar el prototipo.
+La revisión final de la home y las dos páginas de sección general pasó con
+una instalación limpia, TypeScript y una compilación sin claves de Pexels ni
+YouTube. En Chrome se comprobaron el corte de 1024 px, la paginación, el zoom
+de las fotos en desktop y los estados de los bloques sin claves. La
+paginación mobile de Principales se puede usar con teclado y muestra el
+foco y la noticia actual. La primera entrega de la home y la sección general
+queda identificada por la etiqueta `handoff-v1`.
+[Versión de referencia](./HANDOFF.md#versión-de-referencia)
+
+El prototipo Next.js sigue siendo el entorno de trabajo para diseñar las
+páginas pendientes y, más adelante, integrar la API de Dos al Cubo.
 
 ## Inventario de pantallas
 
 | Familia | Estado en este repositorio | Referencia para continuar |
 |---|---|---|
 | Portada `/` | Aprobada | Fuente implementada del lenguaje visual y responsive. |
-| Home `/opcion` | Variante existente, secundaria | Consulta histórica; no condiciona páginas nuevas. |
 | Detalle de nota común `/detalle-nota` | Borrador revisable | Revisar sus elementos y rediseñar lo necesario a partir de la portada. |
 | Detalle live blog | Pendiente de diseño | Definir su experiencia específica cuando se aborde. |
 | Videonota | Pendiente de diseño | Definir la relación entre video y lectura cuando se aborde. |
@@ -61,13 +89,18 @@ de la maqueta.
   reúne los 15 formatos, cupos y capturas de la portada aprobada. Esas capturas
   documentan las diferencias entre formatos de home; las páginas completas se
   consultan en el navegador y no requieren capturas versionadas por rutina.
+- En una jornada habitual, Apertura encabeza la home y AHORA ocupa su lateral
+  en desktop. EN VIVO se reserva para coberturas extraordinarias. Apertura usa
+  un titular de 22 px en mobile y de 32 px desde 1024 px, entre Principal +
+  cuatro y EN VIVO, y muestra la misma firma en ambos anchos. Las miniaturas
+  desktop de Política, Sociedad y Crimen miden 112 × 112 px. [Catálogo de formatos](./CATALOGO_FORMATOS_PORTADA.md)
 - La estructura, el look and feel y la
   [paleta cromática vigente](./DESIGN.md#paleta-cromática-vigente) de `/` son la
   referencia actual. Incluyen logo UNO
   `#4298d4` sin halo en todas las rutas, header mobile `#0b1320` en todo el
-  sitio, carbón `#111827` en el marco de ambas homes mobile, titulares
+  sitio, carbón `#111827` en el marco de la home mobile, titulares
   `#111827` y bajadas `#374151` sobre tarjetas claras en ambos anchos, MAM
-  `#111827` solo en `/` desktop y footer `#0b1320` en `/` a ambos anchos. Los
+  `#111827` en `/` desktop. Los
   indicadores editoriales y «SUSCRIBITE» usan `#ef4444`; «LIVE» sobre blanco
   usa el rojo textual `#dc2626`.
   Aplicar la paleta según el uso de cada color al diseñar las páginas pendientes.
@@ -78,7 +111,7 @@ de la maqueta.
   el cabezal, diez notas y la paginación. La primera página mobile muestra un
   anuncio de muestra de 300 × 250 px entre la principal y el listado. En mobile,
   comparte con `/` el carbón
-  `#111827` del marco, el header y footer `#0b1320`, los titulares `#111827` y
+  `#111827` del marco, el header `#0b1320`, los titulares `#111827` y
   la bajada `#374151`; el cabezal de sección conserva el azul `#1c69a8`. El
   rótulo «Nombre sección» sigue siendo un marcador de la maqueta.
 - La [portada de Ovación](./DEPORTES.md) amplía el panel deportivo aprobado de
@@ -98,6 +131,10 @@ de la maqueta.
   pública; Shorts y algunos widgets dependen de servicios externos. No presentar
   los datos ficticios como hechos ni las interacciones visuales como funciones
   de producción.
+- Los bloques editoriales de la home cargan fotos desde `public/fotos-muestra/home/`.
+  En [la selección editorial](./app/content/editorial-photos.ts) figuran la
+  procedencia y el texto alternativo. Si falta el video de Senatus, una foto
+  local conserva la pieza de análisis y la encuesta sigue visible.
 - En todas las pruebas de páginas editoriales, los títulos y bajadas se alternan
   desde `app/content/typography-calibration.ts`, según la
   [regla de diseño](./DESIGN.md#títulos-y-bajadas-para-todas-las-pruebas).

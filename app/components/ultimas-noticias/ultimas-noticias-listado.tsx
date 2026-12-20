@@ -1,55 +1,31 @@
 import { EditorialImage } from "@/app/components/editorial-image";
-import { getCalibrationTitle } from "@/app/content/typography-calibration";
 import { ArrowDownIcon } from "@/app/components/icons";
+import type { LeadListItem } from "@/app/content/home-lead-list-samples";
 
 interface UltimasNoticiasListadoProps {
-  fotos: Array<{ src: string; alt: string }>;
+  stories: readonly LeadListItem[];
 }
 
-const stories = Array.from({ length: 10 }, (_, index) =>
-  getCalibrationTitle(index),
-);
-
-const authors = [
-  "María González",
-  "Carlos Pérez",
-  "Laura Martínez",
-  "Diego Sánchez",
-];
-
-const categories = [
-  "LOREM IPSUM",
-  "DOLOR SIT",
-  "AMET CONSECTETUR",
-  "ADIPISCING ELIT",
-  "SED EIUSMOD",
-  "TEMPOR INCIDIDUNT",
-  "UT LABORE",
-  "DOLORE MAGNA",
-  "ALIQUA ENIM",
-  "MINIM VENIAM",
-];
-
-export function UltimasNoticiasListado({ fotos }: UltimasNoticiasListadoProps) {
+export function UltimasNoticiasListado({ stories }: UltimasNoticiasListadoProps) {
   return (
     <>
       <div className="news-latest-grid">
-        {fotos.map((foto, index) => (
+        {stories.map((story, index) => (
           <article
             key={index}
             className={`news-latest-item flex gap-3 py-3 ${
-              index !== fotos.length - 1 ? "border-b border-gray-200" : ""
+              index !== stories.length - 1 ? "border-b border-gray-200" : ""
             }`}
           >
             <div className="flex-1 flex flex-col justify-start">
               <span className="ultimatem-category hidden lg:block">
-                {categories[index]}
+                {story.category}
               </span>
-              <h3 className="ultimatem-title font-serif text-base text-gray-900 leading-snug mb-1">
-                {stories[index]}
+              <h3 className="ultimatem-title font-serif text-headline-latest-mobile text-gray-900 mb-1">
+                {story.title}
               </h3>
 
-              {[2, 4, 7, 9].includes(index) && (
+              {story.author && (
                 <div className="ultimatem-author flex items-center gap-1 mt-1">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -63,8 +39,8 @@ export function UltimasNoticiasListado({ fotos }: UltimasNoticiasListadoProps) {
                       clipRule="evenodd"
                     />
                   </svg>
-                  <p className="font-sans font-bold text-gray-500 uppercase text-[8px]">
-                    {authors[[2, 4, 7, 9].indexOf(index)]}
+                  <p className="font-sans text-byline-compact text-gray-500 uppercase">
+                    {story.author}
                   </p>
                 </div>
               )}
@@ -73,8 +49,8 @@ export function UltimasNoticiasListado({ fotos }: UltimasNoticiasListadoProps) {
             <div className="ultimatem-image flex-1 relative aspect-[4/3] flex-shrink-0 overflow-hidden rounded-md">
               <EditorialImage
                 desktopSizes="200px"
-                src={foto.src}
-                alt={foto.alt}
+                src={story.foto.src}
+                alt={story.foto.alt}
                 fill
                 className="object-cover"
                 sizes="(max-width: 1023px) 50vw, 128px"

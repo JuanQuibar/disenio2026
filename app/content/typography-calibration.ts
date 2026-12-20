@@ -24,10 +24,33 @@ export const TYPOGRAPHY_CALIBRATION_SUMMARIES = [
   "Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores saepe repellat",
 ] as const;
 
-function getCalibrationVariant(
-  variants: readonly string[],
+const OPINION_CALIBRATION_TITLES = [
+  {
+    title: "Lorem ipsum dolor sit amet consectetur adipiscing elit",
+    desktopTitle:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt",
+  },
+  {
+    title: "Ut enim ad minim veniam quis nostrud exercitation ullamco",
+    desktopTitle:
+      "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea",
+  },
+  {
+    title: "Sed do eiusmod tempor incididunt ut labore et dolore magna",
+    desktopTitle:
+      "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat",
+  },
+  {
+    title: "Duis aute irure dolor in reprehenderit in voluptate velit",
+    desktopTitle:
+      "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit",
+  },
+] as const;
+
+function getCalibrationVariant<T>(
+  variants: readonly T[],
   index: number,
-): string {
+): T {
   return variants[index % variants.length];
 }
 
@@ -37,4 +60,8 @@ export function getCalibrationTitle(index: number): string {
 
 export function getCalibrationSummary(index: number): string {
   return getCalibrationVariant(TYPOGRAPHY_CALIBRATION_SUMMARIES, index);
+}
+
+export function getOpinionCalibrationTitles(index: number) {
+  return getCalibrationVariant(OPINION_CALIBRATION_TITLES, index);
 }

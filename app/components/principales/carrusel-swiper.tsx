@@ -1,21 +1,18 @@
 "use client";
 
+import { useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Grid, Pagination } from "swiper/modules";
 import type { Swiper as SwiperType } from "swiper";
+import type { HomeStory } from "@/app/content/home-editorial-samples";
 import { CardPrincipales } from "./card-principales";
-import { useState, useRef } from "react"; // 1. Importa useRef
 
 export function CarruselSwiper({
-  fotos,
-  desktopColumns = 3,
+  stories,
 }: {
-  fotos: { src: string; alt: string }[];
-  desktopColumns?: 2 | 3;
+  stories: readonly HomeStory[];
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
-
-  // 2. Crea una ref para guardar la instancia de Swiper
   const swiperRef = useRef<SwiperType | null>(null);
 
   return (
@@ -27,9 +24,9 @@ export function CarruselSwiper({
         grid={{ rows: 1 }}
         breakpoints={{
           1024: {
-            slidesPerView: desktopColumns,
+            slidesPerView: 2,
             spaceBetween: 24,
-            grid: { rows: 6 / desktopColumns, fill: "row" },
+            grid: { rows: 3, fill: "row" },
           },
         }}
         pagination={false}
@@ -39,41 +36,34 @@ export function CarruselSwiper({
         onSlideChange={(swiper) => {
           setActiveIndex(swiper.activeIndex);
         }}
-        // 3. Guarda la instancia de Swiper en nuestra ref
         onSwiper={(swiper) => {
           swiperRef.current = swiper;
         }}
       >
-        {fotos.map((foto, index) => (
+        {stories.map((story, index) => (
           <SwiperSlide key={index}>
-            <CardPrincipales
-              fotos={foto}
-              contentIndex={index}
-              priority={index === 0}
-            />
+            <CardPrincipales story={story} priority={index === 0} />
           </SwiperSlide>
         ))}
       </Swiper>
 
       <div
-        className="
-          swiper-pagination 
-          swiper-pagination-clickable 
-          swiper-pagination-bullets 
-          swiper-pagination-horizontal
-          -mb-8
-        "
+        className="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal -mb-8"
+        role="group"
+        aria-label="Paginación de Principales"
       >
-        {fotos.map((_, index) => (
-          <span
+        {stories.map((_, index) => (
+          <button
             key={index}
+            type="button"
+            aria-label={`Mostrar noticia ${index + 1} de ${stories.length}`}
+            aria-current={index === activeIndex ? "true" : undefined}
             className={`
               swiper-pagination-bullet
               ${index === activeIndex ? "swiper-pagination-bullet-active" : ""}
             `}
-            // 4. ¡AÑADE EL onClick AQUÍ!
             onClick={() => swiperRef.current?.slideTo(index)}
-          ></span>
+          />
         ))}
       </div>
     </div>

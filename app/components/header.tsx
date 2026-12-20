@@ -11,9 +11,9 @@ import {
 import Nav from "./nav";
 import { LogoIcon } from "./icons";
 
-function LiveLink({ className, homeHref }: { className: string; homeHref: string }) {
+function LiveLink({ className }: { className: string }) {
   return (
-    <Link href={`${homeHref}#canal-7`} className={className}>
+    <Link href="/#canal-7" className={className}>
       <span className="site-live-indicator" aria-hidden="true" />
       Canal 7 &amp; Radio Nihuil <span className="site-live-label">EN VIVO</span>
     </Link>
@@ -22,22 +22,20 @@ function LiveLink({ className, homeHref }: { className: string; homeHref: string
 
 export default function Header() {
   const pathname = usePathname();
-  const alternativa = pathname === "/";
-  const home = alternativa || pathname === "/opcion";
-  const homeHref = pathname === "/opcion" ? "/opcion" : "/";
+  const home = pathname === "/";
   const [isCompact, setIsCompact] = useState(false);
 
   useEffect(() => {
-    const updateHeader = () => setIsCompact(alternativa ? window.scrollY >= 37 : window.scrollY > 0);
+    const updateHeader = () => setIsCompact(home ? window.scrollY >= 37 : window.scrollY > 0);
 
     updateHeader();
     window.addEventListener("scroll", updateHeader, { passive: true });
 
     return () => window.removeEventListener("scroll", updateHeader);
-  }, [alternativa]);
+  }, [home]);
 
   return (
-    <header className={`site-header${home ? " site-header--home" : ""}${alternativa ? " site-header--alternative" : isCompact ? " site-header--compact" : ""}`}>
+    <header className={`site-header${home ? " site-header--home" : isCompact ? " site-header--compact" : ""}`}>
       <div
         className="site-header__utility"
         aria-hidden={isCompact || undefined}
@@ -74,7 +72,7 @@ export default function Header() {
             <CalendarDaysIcon aria-hidden="true" />
             Lunes, 24 de Febrero de 2026
           </span>
-          <LiveLink className="site-header__live" homeHref={homeHref} />
+          <LiveLink className="site-header__live" />
         </div>
       </div>
 
@@ -92,7 +90,7 @@ export default function Header() {
               <span />
             </span>
             <Link
-              href={homeHref}
+              href="/"
               aria-label="Diario UNO Mendoza, portada"
               className="site-header__brand-link"
             >
@@ -101,7 +99,7 @@ export default function Header() {
             </Link>
           </div>
 
-          <Nav homeHref={homeHref} activeHome={home} activeSports={pathname === "/deportes"} />
+          <Nav activeHome={home} activeSports={pathname === "/deportes"} />
 
           <div className="site-header__actions" aria-hidden="true">
             <span className="site-header__search-mark">

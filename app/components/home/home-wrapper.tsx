@@ -1,6 +1,5 @@
 import { Suspense } from "react";
-import "./home-alternative.css";
-import type { HomeVariant } from "./home-types";
+import "./home.css";
 import type { ReactNode } from "react";
 import { MuyDestacadaWrapper } from "@/app/components/muy-destacada/muy-destacada-wrapper";
 import { UltimaHoraWrapper } from "@/app/components/ultima-hora/ultima-hora-wrapper";
@@ -47,35 +46,10 @@ function HomeModuleFallback({
   );
 }
 
-export function HomeWrapper({ variante = "original" }: { variante?: HomeVariant }) {
-  const alternativa = variante === "alternativa";
-  const editorial = (
-    <>
-      <Suspense
-        fallback={
-          <HomeModuleFallback module="apertura">
-            <AperturaSkeleton />
-          </HomeModuleFallback>
-        }
-      >
-        <AperturaWrapper />
-      </Suspense>
-      <UltimaHoraWrapper alternativa={alternativa} />
-      <Suspense
-        fallback={
-          <HomeModuleFallback module="principales">
-            <SeccionListadoSkeleton />
-          </HomeModuleFallback>
-        }
-      >
-        <PrincipalesWrapper variante={variante} />
-      </Suspense>
-    </>
-  );
+export function HomeWrapper() {
   return (
     <main
-      className="home-page grid grid-cols-1 content-start items-start gap-2 lg:gap-6"
-      data-home-variant={variante}
+      className="home-page grid grid-cols-1 content-start items-start gap-home-modules-mobile lg:gap-home-modules-desktop"
       id="portada"
     >
       <Suspense
@@ -87,9 +61,27 @@ export function HomeWrapper({ variante = "original" }: { variante?: HomeVariant 
       >
         <MuyDestacadaWrapper />
       </Suspense>
-      {alternativa ? (
-        <div className="home-alternative-editorial">{editorial}</div>
-      ) : editorial}
+      <div className="home-editorial">
+        <Suspense
+          fallback={
+            <HomeModuleFallback module="apertura">
+              <AperturaSkeleton />
+            </HomeModuleFallback>
+          }
+        >
+          <AperturaWrapper />
+        </Suspense>
+        <UltimaHoraWrapper />
+        <Suspense
+          fallback={
+            <HomeModuleFallback module="principales">
+              <SeccionListadoSkeleton />
+            </HomeModuleFallback>
+          }
+        >
+          <PrincipalesWrapper />
+        </Suspense>
+      </div>
       <Suspense
         fallback={
           <HomeModuleFallback module="mam">

@@ -12,7 +12,7 @@ export function RadioNihuilWrapper() {
           <span aria-hidden="true" className="live-heading-dot w-2 h-2 bg-accent-red-live rounded-full inline-block mr-2"></span>
           radio nihuil<span className="hidden lg:inline"> en vivo</span>
         </h3>
-        <div className="live-panel p-2 bg-white rounded-lg shadow-md">
+        <div className="live-panel p-2 bg-white rounded-panel shadow-editorial-panel">
           <RadioNihuilLive />
         </div>
       </div>

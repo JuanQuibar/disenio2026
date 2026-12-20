@@ -1,41 +1,21 @@
 import { EditorialImage } from "@/app/components/editorial-image";
-import { getCalibrationTitle } from "@/app/content/typography-calibration";
+import type { LeadListItem } from "@/app/content/home-lead-list-samples";
 
-const stories = Array.from({ length: 4 }, (_, index) =>
-  getCalibrationTitle(index + 1),
-);
-
-const categories = [
-  "Polo Judicial",
-  "Operativo Regional",
-  "Peritajes Forenses",
-  "Poder Judicial",
-];
-
-const authors: Record<number, string> = {
-  1: "Julián Imazio",
-  3: "Rosana Villegas",
-};
-
-interface CrimenListadoProps {
-  fotos: Array<{ src: string; alt: string }>;
-}
-
-export function CrimenListado({ fotos }: CrimenListadoProps) {
+export function CrimenListado({ stories }: { stories: readonly LeadListItem[] }) {
   return (
     <div className="editorial-side-list news-story-list flex flex-col">
-      {fotos.map((foto, index) => (
+      {stories.map((story, index) => (
         <article
           key={index}
           className={`editorial-side-card news-story-item flex gap-3 py-3 transition-colors ${
-            index !== fotos.length - 1 ? "border-b border-gray-200" : ""
+            index !== stories.length - 1 ? "border-b border-gray-200" : ""
           }`}
         >
-          <div className="editorial-side-card-media relative w-24 h-24 flex-shrink-0 overflow-hidden rounded-md">
+          <div className="editorial-side-card-media relative w-24 h-24 flex-shrink-0 overflow-hidden rounded-card">
             <EditorialImage
               desktopSizes="200px"
-              src={foto.src}
-              alt={foto.alt}
+              src={story.foto.src}
+              alt={story.foto.alt}
               fill
               className="object-cover transition-transform duration-300"
               sizes="(max-width: 1023px) 96px, 112px"
@@ -43,14 +23,13 @@ export function CrimenListado({ fotos }: CrimenListadoProps) {
           </div>
           <div className="editorial-side-card-content flex min-w-0 flex-col justify-center">
             <span className="editorial-side-card-category hidden lg:block">
-              {categories[index]}
+              {story.category}
             </span>
-            <h3 className="editorial-side-card-title font-serif text-sm font-medium text-gray-900 leading-snug mb-1 transition-colors">
-              {stories[index]}
+            <h3 className="editorial-side-card-title font-serif text-headline-secondary-mobile text-gray-900 mb-1 transition-colors">
+              {story.title}
             </h3>
 
-            {/* Firmas solo en la segunda y cuarta noticia (índices 1 y 3) */}
-            {authors[index] && (
+            {story.author && (
               <div className="editorial-story-author flex items-center gap-1 mt-1">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -64,8 +43,8 @@ export function CrimenListado({ fotos }: CrimenListadoProps) {
                     clipRule="evenodd"
                   />
                 </svg>
-                <p className="font-sans font-bold text-gray-500 uppercase text-[8px]">
-                  {authors[index]}
+                <p className="font-sans text-byline-compact text-gray-500 uppercase">
+                  {story.author}
                 </p>
               </div>
             )}

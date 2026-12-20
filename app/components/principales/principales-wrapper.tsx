@@ -1,18 +1,7 @@
 import { CarruselSwiper } from "./carrusel-swiper";
-import { fetchFotos } from "@/app/services/fetchs";
-import { editorialPhotos } from "@/app/content/editorial-photos";
-import type { HomeVariant } from "@/app/components/home/home-types";
+import { principalesSamples } from "@/app/content/home-editorial-samples";
 
-export async function PrincipalesWrapper({ variante = "original" }: { variante?: HomeVariant } = {}) {
-  const fotos = await fetchFotos();
-  const fotosPrincipales = fotos
-    .slice(0, 6)
-    .map((foto, index) => editorialPhotos.principales[index] ?? foto);
-
-  if (fotosPrincipales.length === 0) {
-    return null;
-  }
-
+export function PrincipalesWrapper() {
   return (
     <>
       <div
@@ -35,8 +24,8 @@ export async function PrincipalesWrapper({ variante = "original" }: { variante?:
           </span>
           <span className="news-principales-heading-meta">Al minuto</span>
         </h3>
-        <div className="news-principales-panel p-2 pb-4 bg-white rounded-lg shadow-md">
-          <CarruselSwiper fotos={fotosPrincipales} desktopColumns={variante === "alternativa" ? 2 : 3} />
+        <div className="news-principales-panel p-2 pb-4 bg-white rounded-panel shadow-editorial-panel">
+          <CarruselSwiper stories={principalesSamples} />
         </div>
       </div>
     </>

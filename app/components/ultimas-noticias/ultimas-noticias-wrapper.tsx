@@ -1,14 +1,7 @@
 import { UltimasNoticiasListado } from "./ultimas-noticias-listado";
-import { fetchFotos } from "@/app/services/fetchs";
+import { ultimasSamples } from "@/app/content/home-section-samples";
 
-export async function UltimasNoticiasWrapper() {
-  const fotos = await fetchFotos();
-  const fotosUltimas = fotos.slice(28, 38);
-
-  if (fotosUltimas.length === 0) {
-    return null;
-  }
-
+export function UltimasNoticiasWrapper() {
   return (
     <div
       id="ultimas"
@@ -32,8 +25,8 @@ export async function UltimasNoticiasWrapper() {
           ACTUALIZACIÓN CONTINUA
         </span>
       </div>
-      <div className="ultimatem-panel p-2 bg-white rounded-lg shadow-md">
-        <UltimasNoticiasListado fotos={fotosUltimas} />
+      <div className="ultimatem-panel p-2 bg-white rounded-panel shadow-editorial-panel">
+        <UltimasNoticiasListado stories={ultimasSamples} />
       </div>
     </div>
   );

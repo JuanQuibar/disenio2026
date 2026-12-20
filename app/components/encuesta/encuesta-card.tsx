@@ -1,19 +1,8 @@
-"use client";
+import type { PollResults } from "@/app/content/home-participation-samples";
 
-export function EncuestaCard() {
-  const pollData = {
-    question: "Quaestio de opinione publica: Lorem ipsum dolor sit amet?",
-    totalVotes: 1245,
-    options: [
-      { text: "Optio Prima: Consectetur adipiscing elit", votes: 45, color: "bg-[#1c69a8]" },
-      { text: "Optio Secunda: Sed do eiusmod tempor", votes: 25, color: "bg-[#1c69a8]" },
-      { text: "Optio Tertia: Ut labore et dolore magna", votes: 20, color: "bg-[#1c69a8]" },
-      { text: "Optio Quarta: Ut enim ad minim veniam", votes: 10, color: "bg-[#1c69a8]" },
-    ],
-  };
-
+export function EncuestaCard({ results }: { results: PollResults }) {
   return (
-    <div className="encuesta-card bg-white rounded-lg shadow-md p-6 border border-gray-200">
+    <div className="encuesta-card bg-white rounded-panel shadow-editorial-panel p-6 border border-gray-200">
       <div className="participacion-desktop-header encuesta-desktop-header">
         <div className="participacion-desktop-header-main">
           <svg
@@ -33,14 +22,14 @@ export function EncuestaCard() {
       </div>
 
       <h3 className="encuesta-question font-sans text-xl font-bold text-gray-900 mb-2 leading-tight">
-        {pollData.question}
+        {results.question}
       </h3>
       <p className="encuesta-total encuesta-total-mobile text-xs text-gray-500 mb-6 uppercase tracking-wider font-sans">
-        Total de votos: {pollData.totalVotes}
+        Total de votos: {results.totalVotes}
       </p>
 
       <div className="encuesta-options space-y-4">
-        {pollData.options.map((option, index) => (
+        {results.options.map((option, index) => (
           <div
             key={index}
             className="encuesta-option relative group cursor-pointer"
@@ -51,7 +40,7 @@ export function EncuestaCard() {
                 {option.text}
               </span>
               <span className="text-sm font-sans font-bold text-gray-900">
-                {option.votes}%
+                {option.percentage}%
               </span>
             </div>
 
@@ -59,8 +48,8 @@ export function EncuestaCard() {
             <div className="w-full bg-gray-100 rounded-full h-2.5 overflow-hidden">
               {/* Barra de progreso fill */}
               <div
-                className={`h-2.5 rounded-full ${option.color} opacity-80 group-hover:opacity-100 transition-all duration-500`}
-                style={{ width: `${option.votes}%` }}
+                className="h-2.5 rounded-full bg-[#1c69a8] opacity-80 group-hover:opacity-100 transition-all duration-500"
+                style={{ width: `${option.percentage}%` }}
               ></div>
             </div>
           </div>
@@ -69,7 +58,7 @@ export function EncuestaCard() {
 
       <div className="encuesta-footer mt-6 flex justify-end">
         <p className="encuesta-total encuesta-total-desktop">
-          Total de votos: {pollData.totalVotes}
+          Total de votos: {results.totalVotes}
         </p>
         <button className="encuesta-history-button text-xs font-bold text-[#1c69a8] font-sans uppercase tracking-wider hover:underline">
           Ver resultados anteriores

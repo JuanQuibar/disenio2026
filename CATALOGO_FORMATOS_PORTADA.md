@@ -62,9 +62,12 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Cobertura con video en mobile](./docs/formatos/cobertura-video-mobile.webp)](./docs/formatos/cobertura-video-mobile.webp) | [![Cobertura con video en desktop](./docs/formatos/cobertura-video-desktop.webp)](./docs/formatos/cobertura-video-desktop.webp) |
 
 - **Cupos y campos:** una cobertura con estado «en vivo», título, bajada, autor, URL de video y dos notas relacionadas con categoría y título; las relacionadas admiten bajada y firma.
-- **Fuente actual:** video de muestra de Pexels; textos editoriales de maqueta.
+- **Fuente actual.** La [cobertura de muestra](./app/content/home-coverage-sample.ts)
+  define el video de Pexels, los rótulos de EN VIVO, el titular, la bajada, la
+  firma y las dos relacionadas. El prototipo muestra el bloque cuando obtiene
+  una URL de video válida.
 - **Responsive e interacción:** mobile apila la cobertura y las relacionadas; desktop distribuye protagonista y foco de cobertura. El video tiene controles nativos, autoplay silenciado y loop. Las pistas de hover son visuales; no se debe inferir una navegación de las cards que hoy no existe.
-- **Uso editorial:** una cobertura extraordinaria sobre una emergencia regional, con dos notas que amplían el hecho.
+- **Uso editorial.** EN VIVO se reserva para coberturas extraordinarias, como un anuncio presidencial en cadena nacional. Las dos notas relacionadas amplían el hecho.
 
 #### Cabecera editorial · `cabecera-editorial`
 
@@ -75,9 +78,9 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Cabecera editorial en mobile](./docs/formatos/cabecera-editorial-mobile.webp)](./docs/formatos/cabecera-editorial-mobile.webp) | [![Cabecera editorial en desktop](./docs/formatos/cabecera-editorial-desktop.webp)](./docs/formatos/cabecera-editorial-desktop.webp) |
 
 - **Cupos y campos:** una Apertura con foto, título, bajada y firma; seis Principales con foto, título y metadatos editoriales; cinco noticias de Última hora Agencia en mobile. El lateral desktop reúne **AHORA** con seis titulares, anuncio 300×600, una encuesta de cuatro opciones y **AVANCES DE LA IA** con cuatro titulares. Cada noticia de actualidad necesita al menos título y resumen; se conserva su origen y marca temporal cuando corresponda.
-- **Fuente actual:** fotos y copys editoriales de muestra; noticias de AHORA/Agencia y avances IA preparados en el prototipo; anuncio Pepsi local; encuesta de muestra. El lateral no toma los seis principales como fuente automática.
-- **Responsive e interacción:** desde 1024 px ocupa una grilla 8/4: Apertura encima de Principales en las ocho columnas izquierdas, lateral completo en cuatro columnas a la derecha. Mobile muestra Apertura, Agencia y luego Principales; Principales es carrusel allí y grilla 2×3 en desktop. Los títulos de Agencia, AHORA e IA abren y cierran resúmenes; se conserva teclado, Escape y retorno de foco. La encuesta actual muestra resultados visuales, sin votación persistente.
-- **Uso editorial:** apertura del día, seis lecturas prioritarias y un lateral de actualidad. Su composición interna es fija incluso cuando la cabecera se mueve en el orden de la home.
+- **Fuente actual**. Apertura y Principales reciben fotos, títulos, bajadas y firmas del [contenido de muestra de la cabecera](./app/content/home-editorial-samples.ts). AHORA, Agencia y Avances de la IA usan sus propias noticias de muestra. El anuncio Pepsi y la encuesta se preparan en el prototipo.
+- **Responsive e interacción:** desde 1024 px ocupa una grilla 8/4: Apertura encima de Principales en las ocho columnas izquierdas, lateral completo en cuatro columnas a la derecha. Mobile muestra Apertura, Agencia y luego Principales; Principales es carrusel allí y grilla 2×3 en desktop. En el carrusel, Tab recorre los seis botones con foco visible y Enter o Espacio muestran la noticia elegida. Cada botón identifica su posición para lectores de pantalla y el de la noticia actual indica ese estado. Los títulos de Agencia, AHORA e IA abren y cierran resúmenes; se conserva teclado, Escape y retorno de foco. La encuesta actual muestra resultados visuales, sin votación persistente.
+- **Uso editorial.** En una jornada habitual, Apertura encabeza la home y AHORA queda a su derecha en desktop. La nota de Apertura muestra la misma firma en mobile y desktop. Las seis lecturas prioritarias siguen debajo de Apertura. La cabecera conserva su orden interno si una cobertura extraordinaria la precede.
 
 #### Principal + cuatro · `principal-cuatro`
 
@@ -88,8 +91,8 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Principal + cuatro en mobile](./docs/formatos/principal-cuatro-mobile.webp)](./docs/formatos/principal-cuatro-mobile.webp) | [![Principal + cuatro en desktop](./docs/formatos/principal-cuatro-desktop.webp)](./docs/formatos/principal-cuatro-desktop.webp) |
 
 - **Cupos y campos:** título de sección, posible subtítulo, tono de acento, una nota principal con foto horizontal, título, bajada y firma; cuatro notas secundarias con foto, categoría y título, con firma cuando aplique. Cada nota debe tener referencia editorial propia.
-- **Fuente actual:** noticias y copys de muestra, fotos Pexels con selección editorial local. Política, Sociedad y Crimen comparten la estructura visual; difieren en rótulos, contenido y acento (Crimen usa rojo).
-- **Responsive e interacción:** mobile apila principal y cuatro filas; desktop usa el **ancho completo** con panel y grilla 7/5 interna. Las cards muestran tratamiento de hover; solo enlazar donde la maqueta ya define destino. No existe variante para el área izquierda de ocho columnas de la cabecera.
+- **Fuente actual.** Política, Sociedad y Crimen reciben la nota principal y las cuatro secundarias de la [selección de muestra](./app/content/home-lead-list-samples.ts). Comparten la estructura visual y cada bloque tiene sus propios rótulos y notas. Crimen usa un acento rojo.
+- **Responsive e interacción.** Mobile apila la principal y las cuatro filas. Desktop usa el **ancho completo** con grilla 7/5 interna y miniaturas cuadradas de 112 × 112 px en Política, Sociedad y Crimen. Las cards muestran tratamiento de hover y el enlace existente está en la principal de Crimen. El formato ocupa una fila independiente de la cabecera editorial.
 - **Uso editorial:** crear otra instancia titulada **«Economía»** con su principal y cuatro secundarias propias. Se agrega `principal-cuatro`, se configura ese tema y se seleccionan cinco noticias; no se crea el formato `economia` ni se copian las cinco de Política.
 
 #### Retratos · `retratos`
@@ -101,7 +104,7 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Retratos en mobile](./docs/formatos/retratos-mobile.webp)](./docs/formatos/retratos-mobile.webp) | [![Retratos en desktop](./docs/formatos/retratos-desktop.webp)](./docs/formatos/retratos-desktop.webp) |
 
 - **Cupos y campos:** título y subtítulo de sección, seis perfiles con foto **vertical 3:4**, título y texto alternativo. La imagen vertical es parte distintiva del formato; no sustituirla por una miniatura horizontal agrandada.
-- **Fuente actual:** textos de muestra y fotos editoriales Pexels.
+- **Fuente actual.** Los seis retratos se preparan con fotos locales y titulares de calibración en los datos de muestra de la home.
 - **Responsive e interacción:** grilla 2×3 en mobile, 3×2 en desktop. En mobile el título va debajo de cada foto; en desktop se superpone sobre un degradado. El hover es visual en dispositivos con puntero fino.
 - **Uso editorial:** «Gente» para perfiles culturales. Otra instancia podría llamarse «Protagonistas de la Vendimia» con seis retratos propios.
 
@@ -114,7 +117,7 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Firmas en mobile](./docs/formatos/firmas-mobile.webp)](./docs/formatos/firmas-mobile.webp) | [![Firmas en desktop](./docs/formatos/firmas-desktop.webp)](./docs/formatos/firmas-desktop.webp) |
 
 - **Cupos y campos:** cuatro columnas con autor, avatar, título de la pieza y posible rúbrica o tema breve. El título general del bloque es configurable.
-- **Fuente actual:** cuatro autores, avatares y copys de muestra locales.
+- **Fuente actual.** Las cuatro firmas reúnen autores, avatares y rótulos de muestra. Los títulos de cada ancho provienen de la calibración tipográfica de Opinión.
 - **Responsive e interacción:** 2×2 en mobile y cuatro columnas en desktop. El tratamiento es de tarjeta centrada con retrato circular y titular en itálica. Hover visual; la maqueta no asigna acción real a las cards.
 - **Uso editorial:** «Opinión» con cuatro firmas de la edición; otra instancia podría reunir especialistas sobre una elección.
 
@@ -127,7 +130,7 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Panel deportivo en mobile](./docs/formatos/panel-deportivo-mobile.webp)](./docs/formatos/panel-deportivo-mobile.webp) | [![Panel deportivo en desktop](./docs/formatos/panel-deportivo-desktop.webp)](./docs/formatos/panel-deportivo-desktop.webp) |
 
 - **Cupos y campos:** marca o título del bloque, una agenda/fixture, una nota principal con foto 4:3 y cuatro notas secundarias con foto 3:2, además de una cinta breve de novedades. La principal lleva título y firma, sin bajada en el diseño aprobado.
-- **Fuente actual:** agenda general de DataFactory, fotos deportivas de muestra y textos locales.
+- **Fuente actual.** La agenda viene de DataFactory. La nota principal, las cuatro secundarias y la cinta de novedades se preparan en los datos de muestra de la home.
 - **Responsive e interacción:** panel oscuro en ambos anchos; mobile apila agenda, principal y listado; desktop alinea principal y cuatro secundarias. El ticker se mueve salvo preferencia de movimiento reducido. El widget conserva la interacción que provea DataFactory.
 - **Uso editorial:** «Ovación» para actividad deportiva regional. Una segunda instancia, si se necesitara, elegiría sus propias noticias y fuente de agenda.
 
@@ -140,7 +143,7 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Últimas noticias en mobile](./docs/formatos/ultimas-noticias-mobile.webp)](./docs/formatos/ultimas-noticias-mobile.webp) | [![Últimas noticias en desktop](./docs/formatos/ultimas-noticias-desktop.webp)](./docs/formatos/ultimas-noticias-desktop.webp) |
 
 - **Cupos y campos:** diez noticias ordenadas, cada una con foto horizontal, titular y posible categoría y firma; título y leyenda del bloque.
-- **Fuente actual:** fotos Pexels y titulares de muestra.
+- **Fuente actual.** Las diez piezas se preparan en los datos de muestra de la home, con foto local, titular, categoría y firma cuando corresponde.
 - **Responsive e interacción:** lista vertical de diez en mobile, dos columnas de cinco en desktop. «Cargar más noticias» es **solo visual** en la maqueta: no pagina ni agrega elementos. El hover tampoco abre una nota aquí; en producción esas acciones requieren definición funcional explícita.
 - **Uso editorial:** un cierre de portada con diez lecturas recientes de Cuyo y el país.
 
@@ -192,7 +195,11 @@ El editor debe poder agregar **más de una instancia de cualquier formato** y or
 | [![Participación y análisis en mobile](./docs/formatos/participacion-analisis-mobile.webp)](./docs/formatos/participacion-analisis-mobile.webp) | [![Participación y análisis en desktop](./docs/formatos/participacion-analisis-desktop.webp)](./docs/formatos/participacion-analisis-desktop.webp) |
 
 - **Cupos y campos:** una encuesta con pregunta, **cuatro** opciones, porcentajes y total de votos; dos piezas de análisis Senatus, una con video y otra con imagen, cada una con título y bajada. Ambas mitades pertenecen a la misma instancia compuesta.
-- **Fuente actual:** encuesta y copys de muestra; Senatus combina video y foto de muestra.
+- **Fuente actual.** La encuesta del bloque y la del lateral de AHORA usan la
+  misma [muestra de pregunta y resultados](./app/content/home-participation-samples.ts).
+  Senatus prepara dos piezas con título, bajada y firma. La primera muestra
+  un video de Pexels o una foto local de respaldo. La segunda usa su propia
+  foto local.
 - **Responsive e interacción:** mobile apila encuesta y dos notas de Senatus; desktop ubica encuesta y Senatus en una fila de dos columnas. Los porcentajes y «Ver resultados anteriores» son visuales hoy, sin votación ni historial persistente. El video de Senatus usa reproducción automática al entrar en vista, según las reglas del componente.
 - **Uso editorial:** sondeo del día junto a dos análisis que profundizan el tema. Al mover el bloque, encuesta y Senatus se mueven juntos en ese orden.
 
