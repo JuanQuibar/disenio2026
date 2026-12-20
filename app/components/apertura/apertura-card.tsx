@@ -35,7 +35,7 @@ export function AperturaCard({ foto }: AperturaCardProps) {
           DECISIÓN ESTRATÉGICA REGIONAL
         </p>
 
-        <h2 className="font-serif font-bold text-[1.5rem]/[1.8rem]">
+        <h2 className="font-serif font-bold text-[1.375rem]/[1.65rem]">
           {APERTURA_STORY.title}
         </h2>
         <p className="pt-2 bajada font-sans">{APERTURA_STORY.summary}</p>
